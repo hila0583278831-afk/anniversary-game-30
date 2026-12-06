@@ -1050,6 +1050,7 @@ var ROOMS=[
 var sAud=null;
 function stopSay(){if(sAud){var a=sAud;sAud=null;try{a.pause()}catch(e){}}}
 function sayFile(f,cb){
+  if(window.__ASSETS&&window.__ASSETS[f])f=window.__ASSETS[f];
   stopSay();var au=new Audio(f),d=false;sAud=au;
   function fin(){if(d)return;d=true;if(sAud===au)sAud=null;if(cb)cb()}
   au.addEventListener('ended',fin);au.addEventListener('error',function(){setTimeout(fin,1500)});
