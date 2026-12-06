@@ -1,0 +1,1201 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>שלושים מעלות</title>
+<style>/* פונטים מקומיים - עובד גם בלי אינטרנט */
+@font-face {
+  font-family: 'Frank Ruhl Libre';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/FrankRuhlLibre-400-hebrew.woff2) format('woff2');
+  unicode-range: U+0307-0308, U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+}
+@font-face {
+  font-family: 'Frank Ruhl Libre';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/FrankRuhlLibre-400-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Frank Ruhl Libre';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(fonts/FrankRuhlLibre-500-hebrew.woff2) format('woff2');
+  unicode-range: U+0307-0308, U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+}
+@font-face {
+  font-family: 'Frank Ruhl Libre';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(fonts/FrankRuhlLibre-500-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Frank Ruhl Libre';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/FrankRuhlLibre-700-hebrew.woff2) format('woff2');
+  unicode-range: U+0307-0308, U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+}
+@font-face {
+  font-family: 'Frank Ruhl Libre';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/FrankRuhlLibre-700-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Frank Ruhl Libre';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(fonts/FrankRuhlLibre-900-hebrew.woff2) format('woff2');
+  unicode-range: U+0307-0308, U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+}
+@font-face {
+  font-family: 'Frank Ruhl Libre';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(fonts/FrankRuhlLibre-900-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Heebo';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Heebo-400-hebrew.woff2) format('woff2');
+  unicode-range: U+0307-0308, U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+}
+@font-face {
+  font-family: 'Heebo';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Heebo-400-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Heebo';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(fonts/Heebo-500-hebrew.woff2) format('woff2');
+  unicode-range: U+0307-0308, U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+}
+@font-face {
+  font-family: 'Heebo';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(fonts/Heebo-500-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Heebo';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/Heebo-700-hebrew.woff2) format('woff2');
+  unicode-range: U+0307-0308, U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+}
+@font-face {
+  font-family: 'Heebo';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/Heebo-700-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Heebo';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(fonts/Heebo-900-hebrew.woff2) format('woff2');
+  unicode-range: U+0307-0308, U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+}
+@font-face {
+  font-family: 'Heebo';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(fonts/Heebo-900-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<style>
+/* חדר ערב כחול עמוק שמתחמם לזהב ככל שהמד עולה. לוח 1920x1080 שמתכווץ למסך */
+:root{
+  --ink:#0d0914; --ink2:#1a1230; --gold:#f0b94d; --cream:#fff4de; --ice:#9a8cff; --ok:#4fc27f; --bad:#e8604f;
+  --font:'PingHeb','Ping','Heebo','Assistant',system-ui,sans-serif;
+  --warm:0;
+  color-scheme:dark;
+}
+html,body{height:100%;margin:0;background:#050a14;overflow:hidden;font-family:var(--font);color:var(--cream)}
+*{box-sizing:border-box}
+button{font-family:inherit;color:inherit;cursor:pointer}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="steelH" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4c535f"/><stop offset=".3" stop-color="#e9ecf2"/><stop offset=".6" stop-color="#a9b0bd"/><stop offset="1" stop-color="#4c535f"/></linearGradient>
+<linearGradient id="steelV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1f3f8"/><stop offset=".45" stop-color="#9aa1ae"/><stop offset="1" stop-color="#555c69"/></linearGradient>
+<linearGradient id="brass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fde9a0"/><stop offset=".35" stop-color="#e2ac36"/><stop offset=".75" stop-color="#b27a1b"/><stop offset="1" stop-color="#7a4f0c"/></linearGradient>
+<linearGradient id="woodBody" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a56b31"/><stop offset=".5" stop-color="#7a4a22"/><stop offset="1" stop-color="#4f2d16"/></linearGradient>
+<linearGradient id="woodLid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bd7e3c"/><stop offset=".6" stop-color="#8b5527"/><stop offset="1" stop-color="#683f1f"/></linearGradient>
+<radialGradient id="glowR"><stop offset="0" stop-color="#fff0b8"/><stop offset=".5" stop-color="#ffc857" stop-opacity=".7"/><stop offset="1" stop-color="#ffc857" stop-opacity="0"/></radialGradient>
+<radialGradient id="rivet" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#6b7280"/></radialGradient>
+<clipPath id="lidClip"><path d="M56 186 Q56 50 240 50 Q424 50 424 186 Z"/></clipPath>
+<filter id="wood" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".006 .4" numOctaves="4" seed="7"/><feColorMatrix type="matrix" values="0 0 0 0 .2  0 0 0 0 .1  0 0 0 0 .04  0 0 0 1.7 -.5"/></filter>
+<filter id="blur8" x="-20%" y="-100%" width="140%" height="300%"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="dsh" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#000" flood-opacity=".55"/></filter>
+</defs></svg>
+<div id="app">
+<style>
+#app{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0;direction:rtl;overflow:hidden;background:var(--ink);user-select:none;-webkit-user-select:none}
+#bg{position:absolute;inset:0;background:
+  radial-gradient(ellipse at 50% 112%,rgba(240,185,77,calc(.04 + var(--warm)*.16)),transparent 62%),
+  linear-gradient(180deg,#0d0914,#17102b 60%,#0d0914)}
+#bg i{position:absolute;border-radius:50%;filter:blur(110px);opacity:.2;animation:drift 18s ease-in-out infinite alternate}
+#bg i:nth-child(1){width:700px;height:700px;right:-120px;top:-160px;background:#3b2a8f}
+#bg i:nth-child(2){width:600px;height:600px;left:-100px;bottom:-200px;background:#7a3d8f;animation-duration:24s}
+@keyframes drift{to{transform:translate(60px,40px)}}
+.screen{position:absolute;inset:0;display:none}
+.screen.on{display:block}
+.btn{font-size:40px;font-weight:700;padding:22px 52px;border-radius:999px;border:3px solid var(--gold);background:var(--gold);color:#241705;transition:transform .15s,filter .15s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.07)}
+.btn:focus-visible{outline:4px solid var(--cream);outline-offset:4px}
+.btn.ghost{background:transparent;color:var(--gold)}
+.btn.small{font-size:26px;padding:12px 28px}
+</style>
+<div id="bg"><i></i><i></i></div>
+
+<!-- הגדרות -->
+<section id="setup" class="screen on">
+<style>
+#setup .box{position:absolute;right:50%;transform:translateX(50%);top:50px;width:1100px;text-align:center}
+#setup .eyebrow{font-size:30px;letter-spacing:.12em;color:var(--gold);margin-bottom:6px}
+#setup h1{font-size:84px;line-height:1.05;margin:0 0 14px;font-weight:900}
+#setup p{font-size:30px;line-height:1.5;margin:0 auto 22px;max-width:900px;color:#d8d2c2}
+#setup textarea{width:640px;height:420px;font-size:34px;line-height:1.5;padding:18px 24px;border-radius:24px;border:3px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06);color:var(--cream);font-family:inherit;resize:none;direction:rtl}
+#setup textarea:focus{outline:4px solid var(--gold);border-color:var(--gold)}
+#setup .row{display:flex;gap:28px;justify-content:center;margin-top:26px}
+#setup .hint{font-size:24px;margin-top:20px;color:#9fb0cf}
+</style>
+<div class="box">
+  <div class="eyebrow">שלושים שנה · אבא ואמא</div>
+  <h1>שלושים מעלות</h1>
+  <p>12 המשתתפים כבר כאן. אפשר לערוך את השמות, שם בכל שורה.</p>
+  <textarea id="namesIn" aria-label="שמות המשתתפים, שם בכל שורה" placeholder="שם בכל שורה (עד 16 משתתפים)"></textarea>
+  <div class="row">
+    <button id="btnComp" class="btn">התחלה</button>
+  </div>
+  <div class="hint">המוזיקה מתחילה בלחיצה. במקרן מומלץ מסך מלא (F11).</div>
+</div>
+</section>
+
+<!-- פתיחה -->
+<section id="intro" class="screen">
+<style>
+#introPhoto{opacity:0;transition:opacity 1.6s .3s,transform 1.6s .3s;transform:translateY(24px)}#intro.walk #introPhoto{opacity:1;transform:none}#introBig{transition:opacity 1.6s}#intro.walk #introBig{opacity:1!important}
+#introWrap{position:absolute;inset:0;transform-origin:960px 700px;transition:transform 1.5s cubic-bezier(.6,0,.9,.4),opacity 1.5s}
+#introWrap.zoom{transform:scale(7);opacity:0}
+#introSvg{position:absolute;inset:0;width:1920px;height:1080px}
+.char{transition:transform 2.4s cubic-bezier(.2,.7,.2,1)}
+#introDad{transform:translateX(900px)}
+#introMom{transform:translateX(-900px)}
+#intro.walk #introDad,#intro.walk #introMom{transform:translateX(0)}
+#introTitle{position:absolute;left:0;right:0;top:70px;text-align:center}
+#introTitle .t1{font-size:210px;font-weight:900;line-height:1;color:var(--gold);animation:rise 1.4s both}
+#introTitle .t2{font-size:64px;margin-top:6px;animation:rise 1.4s .6s both}
+@keyframes rise{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+.cap{backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);position:absolute;left:150px;right:150px;bottom:48px;min-height:150px;padding:26px 44px;border-radius:30px;background:rgba(13,9,20,.84);border:2px solid rgba(240,185,77,.45);display:none}
+.cap.on{display:block;animation:rise .5s both}
+.cap b{display:block;font-size:30px;color:var(--gold);margin-bottom:6px}
+.cap span{font-size:50px;line-height:1.3;font-weight:500}
+#skipIntro{position:absolute;left:50px;top:40px;z-index:5}
+</style>
+<div id="introWrap">
+  <div id="introSvgHost"></div>
+  <div id="introTitle"><div class="t1"><span id="introNum">0</span>°</div><div class="t2">שלושים שנה. והתיבה נעולה.</div></div>
+</div>
+<div class="cap" id="icap"><b id="icapWho"></b><span id="icapTxt"></span></div>
+<button id="skipIntro" class="btn small ghost">דילוג</button>
+</section>
+
+<!-- משחק -->
+<section id="game" class="screen">
+<style>
+#gHead{position:absolute;right:50px;left:50px;top:28px;height:128px;display:flex;align-items:center;gap:36px}
+#deg{font-size:128px;font-weight:900;color:var(--gold);min-width:250px;line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap}
+#deg small{font-size:64px;font-weight:700}
+#thermo{flex:1;position:relative;height:110px}
+#thTrack{position:absolute;right:0;left:0;top:22px;height:44px;border-radius:22px;background:rgba(255,255,255,.12);overflow:hidden}
+#thFill{position:absolute;right:0;top:0;bottom:0;width:0;border-radius:22px;transition:width .9s cubic-bezier(.2,.8,.2,1),background .9s}
+.tick{position:absolute;top:72px;transform:translateX(50%);font-size:26px;color:#b5c2dc;font-variant-numeric:tabular-nums}
+#pauseBtn{height:84px;padding:0 34px;border-radius:999px;border:3px solid rgba(255,255,255,.3);background:rgba(255,255,255,.06);font-size:30px;font-weight:700}
+#pauseBtn:hover,#muteBtn:hover{border-color:var(--gold)}
+#pauseOv{position:absolute;inset:0;z-index:20;display:none;align-items:center;justify-content:center;background:rgba(13,9,20,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+#pauseOv.on{display:flex}
+#pauseOv h2{font-size:130px;font-weight:900;color:var(--gold);margin:0 0 40px;text-align:center}
+#pauseOv .prow{display:flex;gap:28px;justify-content:center}
+#muteBtn{width:84px;height:84px;border-radius:50%;border:3px solid rgba(255,255,255,.3);background:rgba(255,255,255,.06);font-size:30px;font-weight:700}
+#gChest{position:absolute;right:30px;top:180px;width:440px;text-align:center}
+#gChest::before{content:'';position:absolute;left:-40px;right:-40px;top:-40px;height:420px;background:radial-gradient(ellipse at 50% 55%,rgba(240,185,77,calc(.1 + var(--warm)*.45)),transparent 68%);pointer-events:none}
+#gChest svg{position:relative;width:440px;height:auto;display:block}
+#gChest .cc{font-size:28px;line-height:1.35;color:#c4cee3;margin-top:8px}
+#players{position:absolute;left:40px;top:190px;width:430px}
+#players h3{margin:0 0 12px;font-size:30px;font-weight:700;color:var(--gold)}
+#chips{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.chip{backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);display:flex;justify-content:space-between;align-items:center;gap:8px;padding:0 16px;height:70px;border-radius:16px;border:3px solid rgba(255,255,255,.16);background:rgba(255,255,255,.06);font-size:30px;text-align:right}
+.chip .pn{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:500}
+.chip .ps{color:var(--gold);font-weight:700;font-variant-numeric:tabular-nums}
+.chip:hover{border-color:var(--gold)}
+.chip.locked{background:var(--gold);color:#241705;border-color:var(--cream);transform:scale(1.04)}
+.chip.locked .ps{color:#241705}
+.chip.banned{opacity:.3;text-decoration:line-through}
+.chip{position:relative;overflow:visible}
+.chip.lead{border-color:var(--gold);box-shadow:0 0 18px rgba(240,185,77,.45)}
+.chip.lead::before{content:'👑';position:absolute;top:-38px;right:8px;font-size:48px;line-height:1;filter:drop-shadow(0 2px 3px rgba(0,0,0,.6));animation:crownIn .6s cubic-bezier(.3,1.6,.5,1)}
+@keyframes crownIn{from{transform:translateY(-14px) scale(.3);opacity:0}to{transform:none;opacity:1}}
+.chip.pop{animation:chipPop .9s}
+@keyframes chipPop{30%{background:var(--ok);transform:scale(1.08)}}
+#bigNum{position:absolute;left:470px;right:450px;top:90px;text-align:center;font-size:640px;line-height:1;font-weight:900;color:transparent;-webkit-text-stroke:3px rgba(255,255,255,.09);pointer-events:none;font-variant-numeric:tabular-nums}
+#eyebrow{position:absolute;right:60px;top:158px;font-size:20px;letter-spacing:.14em;color:#8f86c9}
+#sticker{position:absolute;right:130px;top:760px;transform:rotate(-8deg);background:var(--gold);color:#241705;font-weight:900;font-size:40px;padding:6px 22px;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+#center{position:absolute;z-index:1;left:520px;right:490px;top:182px}
+#game.parents #center{left:150px}
+#game.parents #players{display:none}
+#qMeta{display:flex;justify-content:space-between;align-items:center;font-size:30px;color:var(--gold);font-weight:700}
+#tnum{font-size:40px;font-variant-numeric:tabular-nums;min-width:70px;text-align:left}
+#tnum.low{color:var(--bad)}
+#tbarW{height:14px;border-radius:7px;background:rgba(255,255,255,.12);margin:10px 0 22px;overflow:hidden}
+#tbar{height:100%;width:100%;margin-right:auto;border-radius:7px;background:var(--ice);transition:width .1s linear,background .3s}
+#tbar.low{background:var(--bad)}
+#qText{font-size:62px;line-height:1.22;font-weight:700;min-height:230px;text-wrap:balance}
+#qHint{font-size:30px;color:var(--gold);min-height:40px}
+#opts{display:grid;gap:18px;grid-template-columns:1fr 1fr;margin-top:6px}
+#opts.one{grid-template-columns:1fr}
+.opt{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);display:flex;align-items:center;gap:20px;padding:22px 26px;min-height:132px;border-radius:30px;border:2px solid rgba(255,255,255,.22);background:linear-gradient(160deg,rgba(255,255,255,.12),rgba(255,255,255,.04));font-size:46px;font-weight:500;text-align:right;transition:transform .12s,background .2s,border-color .2s}
+.opt:hover{border-color:var(--gold);transform:translateY(-2px)}
+.opt:focus-visible{outline:4px solid var(--cream)}
+.opt .lt{flex:none;width:70px;height:70px;border-radius:50%;background:var(--gold);color:#241705;font-weight:900;font-size:40px;display:flex;align-items:center;justify-content:center}
+.opt.sel{border-color:var(--gold);background:rgba(240,185,77,.22)}
+.opt.good{background:var(--ok);border-color:#c9ffe0;color:#06210f}
+.opt.bad{background:var(--bad);border-color:#ffd0c9;color:#fff}
+.opt.dim{opacity:.28}
+#toast{position:absolute;left:50%;bottom:36px;transform:translateX(-50%) translateY(30px);opacity:0;max-width:1300px;text-align:center;font-size:52px;font-weight:700;padding:18px 48px;border-radius:26px;background:var(--ok);color:#06210f;transition:opacity .25s,transform .25s;pointer-events:none;z-index:4}
+#toast.on{opacity:1;transform:translateX(-50%)}
+#toast.bad{background:var(--bad);color:#fff}
+#toast.info{background:var(--gold);color:#241705}
+#hostHint{position:absolute;left:40px;bottom:14px;font-size:20px;color:#6f7f9f}
+#gActions{position:absolute;left:40px;top:150px}
+.lock .shackle{transform-box:fill-box;transform-origin:100% 100%;transition:transform .6s}
+.lock.open .shackle{transform:translate(0,-6px) rotate(32deg)}
+.lock.pulse{animation:lk 1s}
+@keyframes lk{40%{transform-box:fill-box;filter:drop-shadow(0 0 14px #ffe08a)}}
+
+/* ---- סידור מחדש: רגוע ומסודר ---- */
+#gHead{top:24px;height:96px;gap:28px}
+#deg{font-size:84px;min-width:190px}#deg small{font-size:44px}
+#thermo{height:84px}#thTrack{top:14px;height:28px;border-radius:14px}#thFill{border-radius:14px}
+.tick{top:50px;font-size:22px}
+#pauseBtn{height:64px;font-size:26px;padding:0 28px}#muteBtn{width:64px;height:64px;font-size:26px}
+#bigNum,#eyebrow,#sticker{display:none}
+#skipQBtn{height:64px;padding:0 28px;border-radius:999px;border:3px solid rgba(240,185,77,.6);background:rgba(240,185,77,.1);color:var(--gold);font-size:26px;font-weight:700}#skipQBtn:hover{background:rgba(240,185,77,.25)}
+#gChest{left:70px;right:auto;top:170px;width:420px}
+#gChest::before{height:360px;background:radial-gradient(ellipse at 50% 50%,rgba(240,185,77,calc(.04 + var(--warm)*.2)),transparent 68%)}
+#gChest .pchest{width:420px;filter:drop-shadow(0 16px 20px rgba(0,0,0,.5))}
+#gChest .cc{font-size:24px;color:#9fb0cf;margin-top:14px}
+#center{left:580px;right:90px;top:150px}
+#qMeta{font-size:26px}#tnum{font-size:34px}
+#tbarW{height:10px;margin:8px 0 18px}
+#qText{font-size:56px;min-height:160px}
+#opts{gap:14px;margin-top:0}
+.opt{min-height:104px;padding:16px 24px;border-radius:22px;border:2px solid rgba(255,255,255,.14);background:rgba(255,255,255,.06);font-size:36px}
+.opt .lt{width:56px;height:56px;font-size:32px;background:rgba(240,185,77,.9)}
+#players{left:70px;right:90px;top:auto;bottom:44px;width:auto}
+#players h3{font-size:22px;color:#9fb0cf;font-weight:500;margin:0 0 10px}
+#chips{grid-template-columns:repeat(6,1fr);gap:10px}
+.chip{height:62px;border-radius:14px;font-size:28px;border-width:2px}
+.chip.locked{transform:none;box-shadow:0 0 0 4px rgba(240,185,77,.35)}
+#toast{bottom:262px;font-size:44px}
+#hostHint{bottom:10px;font-size:18px;left:70px}
+</style>
+<div id="gHead">
+  <div id="deg"><span id="degN">0</span><small>°</small></div>
+  <div id="thermo">
+    <div id="thTrack"><div id="thFill"></div></div>
+    <div id="thTicks"></div>
+  </div>
+  <div id="jarC"><img src="jar_cut.png" alt=""><b id="jarN">0</b><span>/30 פכים</span></div>
+  <button id="muteBtn" aria-label="הפעלה והשתקה של המוזיקה">♪</button>
+  <button id="skipQBtn" aria-label="דילוג לשאלה הבאה">שאלה הבאה ◂</button>
+  <button id="pauseBtn" aria-label="עצירה">עצירה</button>
+</div>
+<div id="gChest"><div id="gChestSvg"></div><div class="cc">כל תשובה נכונה פותחת את המנעולים עוד קצת.<br><span id="cc2">שישה מנעולים, שלושים שאלות.</span></div></div>
+<div id="bigNum"></div>
+<div id="eyebrow">/ שלושים שאלות · שלושים מעלות</div>
+<div id="sticker">30°</div>
+<div id="center">
+  <div id="qMeta"><span id="qNum"></span><span id="tnum"></span></div>
+  <div id="tbarW"><div id="tbar"></div></div>
+  <div id="qText"></div>
+  <div id="qHint"></div>
+  <div id="opts"></div>
+</div>
+<div id="players"><h3>מי עונה? לוחצים על השם</h3><div id="chips"></div></div>
+<div id="search"><img id="srImg" alt=""><div id="srSpots"></div>
+  <div id="srTop"><span id="srTitle"></span><span id="srCount"></span></div>
+  <div id="srCap">התיבה מרמזת…</div>
+  <div id="srBtns"><button id="srReplay" class="btn small ghost">שמעו שוב</button><button id="srSkip" class="btn small ghost">דלג ◂</button></div>
+</div>
+<div id="toast"></div>
+<div id="hostHint"></div>
+<div id="pauseOv"><div class="pbox"><h2>המשחק מושהה</h2><div class="prow"><button id="resumeBtn" class="btn">המשך</button><button id="quitBtn" class="btn ghost">סיום וחזרה להגדרות</button></div></div></div>
+</section>
+
+<!-- סיום -->
+<section id="finale" class="screen">
+<style>
+#nestWrap{position:absolute;left:50%;top:48%;transform:translate(-50%,-50%);width:760px}
+#nestWrap svg{width:100%;height:auto;display:block}
+#nestWrap.pop{animation:pop .8s cubic-bezier(.2,1.4,.4,1)}
+@keyframes pop{from{opacity:0;transform:translate(-50%,-50%) scale(.35)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
+#nestWrap.out{animation:out .6s forwards}
+@keyframes out{to{opacity:0;transform:translate(-50%,-50%) scale(1.5)}}
+
+.pchest{position:relative;width:100%;aspect-ratio:4/3;filter:drop-shadow(0 24px 30px rgba(0,0,0,.6))}
+.pchest .base{-webkit-mask-image:linear-gradient(to right,transparent,#000 3.5%,#000 96.5%,transparent),linear-gradient(to bottom,transparent,#000 4%,#000 96%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 3.5%,#000 96.5%,transparent),linear-gradient(to bottom,transparent,#000 4%,#000 96%,transparent);mask-composite:intersect;position:absolute;inset:0;width:100%;height:100%;transition:transform 1s cubic-bezier(.3,1.3,.5,1),filter 1s}
+.pchest .lock{position:absolute;background-image:url(chest_locked.jpg);background-size:826% 325.4%;background-repeat:no-repeat;transform-origin:50% 8%;-webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 80%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 80%,transparent 100%);transition:transform .9s cubic-bezier(.5,0,.9,.5),opacity .7s .15s}
+.pchest .lock.open{transform:translateY(60px) rotate(18deg);opacity:0}
+.pchest .lock.pulse{animation:lkp 1s}
+@keyframes lkp{0%,100%{filter:none}40%{filter:brightness(1.8) drop-shadow(0 0 18px #f0b94d)}}
+.pchest .glowp{position:absolute;left:5%;right:5%;top:-14%;height:60%;background:radial-gradient(ellipse at 50% 70%,rgba(255,214,120,.95),rgba(240,185,77,.35) 45%,transparent 70%);opacity:0;transition:opacity .9s;pointer-events:none}
+.pchest.open .glowp{opacity:1}
+.pchest.open .base{transform:translateY(-10px) scale(1.03);filter:brightness(1.25) saturate(1.1)}
+#gChest .pchest{width:440px}
+.chest{overflow:visible}
+.chest .lid{transform-box:fill-box;transform-origin:50% 100%;transition:transform 1s cubic-bezier(.3,1.3,.5,1)}
+.chest.open .lid{transform:translateY(-98px) rotate(-6deg)}
+.chest .glow ellipse{transition:opacity .8s}
+.chest.open .glow ellipse{opacity:.95}
+#note{position:absolute;left:50%;top:44%;width:1000px;padding:56px 64px;background:#fff4de;color:#231a0d;border-radius:12px;text-align:center;font-size:56px;line-height:1.35;font-weight:700;transform:translate(-50%,-30%) rotate(-2deg);opacity:0;transition:opacity .8s,transform .9s cubic-bezier(.2,1,.3,1);box-shadow:0 30px 70px rgba(0,0,0,.5);z-index:3}
+#note.on{opacity:1;transform:translate(-50%,-50%) rotate(-2deg)}
+#note small{display:block;font-size:30px;color:#7a5a24;margin-top:18px}
+#turn{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;font-size:190px;font-weight:900;color:var(--gold);display:none;z-index:4}
+#turn.on{display:block;animation:rise .6s both}
+#cele{position:absolute;inset:0;display:none;text-align:center;z-index:5;background:radial-gradient(ellipse at 50% 60%,rgba(240,185,77,.4),rgba(13,9,20,.97) 70%)}
+#cele.on{display:block}
+#cele .c1{font-size:190px;font-weight:900;color:var(--gold);margin-top:110px;line-height:1.05;animation:rise 1s both}
+#cele .c2{font-size:80px;font-weight:700;margin-top:20px;animation:rise 1s .5s both}
+#cele .c3{font-size:50px;margin:34px auto 0;max-width:1400px;line-height:1.4;color:#f0e6cc;animation:rise 1s 1s both}
+#cele .c4{font-size:42px;margin-top:40px;color:var(--gold);animation:rise 1s 1.5s both}
+#cele .c5{font-size:28px;margin-top:70px;color:#9fb0cf;animation:rise 1s 2s both}
+#cele .row{display:flex;gap:24px;justify-content:center;margin-top:48px;animation:rise 1s 2.4s both}
+
+#cele{background:radial-gradient(ellipse at 50% 40%,#fff9ec,#f4e7cc 55%,#e6d2ab 100%)}
+#cele::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' seed='4'/><feColorMatrix values='0 0 0 0 .35  0 0 0 0 .22  0 0 0 0 .05  0 0 0 .55 -.12'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>");opacity:.5;mix-blend-mode:multiply;pointer-events:none}
+#cele .cbig{position:absolute;left:0;right:0;top:0px;font-size:420px;font-weight:900;line-height:1;white-space:nowrap;
+ background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' seed='4'/><feColorMatrix values='0 0 0 0 .35  0 0 0 0 .22  0 0 0 0 .05  0 0 0 .55 -.12'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>"),repeating-linear-gradient(115deg,rgba(255,255,255,.0) 0 40px,rgba(255,255,255,.35) 48px,rgba(255,255,255,0) 60px),linear-gradient(180deg,#f3d27a 0%,#c98f2c 38%,#8a5a12 55%,#e5b95a 78%,#b27a1c 100%);
+ -webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 6px 0 rgba(120,80,20,.25)) drop-shadow(0 18px 24px rgba(120,80,20,.25));animation:rise 1.2s both}
+#cele .cphoto{position:absolute;left:0;right:0;top:150px;text-align:center;animation:rise 1.2s .4s both}
+#cele .cphoto img{height:580px;width:auto;filter:drop-shadow(0 22px 22px rgba(70,40,10,.45)) drop-shadow(0 0 2px rgba(255,255,255,.6))}
+#cele .c2{position:absolute;left:0;right:0;top:742px;margin:0;font-size:54px;color:#4a2f12;text-shadow:none}
+#cele .c3{position:absolute;left:0;right:0;top:816px;margin:0 auto;font-size:38px;color:#5b4126;max-width:1500px}
+#cele .c4{position:absolute;left:0;right:0;top:878px;margin:0;font-size:30px;color:#8a5a12}
+#cele .row{position:absolute;left:0;right:0;top:940px;margin:0}
+#cele .c5{position:absolute;left:0;right:0;bottom:6px;margin:0;font-size:20px;color:#8d7a5a}
+#cele .row .btn{font-size:34px;padding:14px 44px}
+#cele .btn.ghost{color:#6b4410;border-color:#c98f2c}
+</style>
+<div id="jarsWall"><div class="jt">שלושים פכי שמן, וכולם אצלי</div><div class="jg" id="jarsG"></div></div>
+<div id="nestWrap"></div>
+<div id="note"></div>
+<div id="turn">הסתובבו!</div>
+<div class="cap" id="fcap"><b id="fcapWho"></b><span id="fcapTxt"></span></div>
+<div id="cele">
+  <div class="cbig" aria-hidden="true">מזל טוב</div>
+  <div class="cphoto"><img src="parents_cut.png" alt="אבא ואמא"></div>
+  <div class="c2">אבא ואמא, 30 שנה!</div>
+  <div class="c3">ל' היא 30. ואנחנו מאחלים לכם כח (כ"ח): הרבה כח, שמחה ונחת.</div>
+  <div class="c4">באהבה: מיכל · הילה · שלמה · רבקה · חנה · יהודה · אליהו · יהודית</div>
+  <div class="row" id="celeBtns"></div>
+  <div class="c5">עיצוב ובנייה: HILA IVGY</div>
+</div>
+</section>
+
+<!-- טבלת מנצחים -->
+<section id="board" class="screen">
+<style>
+#board h2{position:absolute;right:0;left:0;top:50px;margin:0;text-align:center;font-size:110px;font-weight:900;color:var(--gold)}
+#winner{position:absolute;right:0;left:0;top:190px;text-align:center}
+#winner .wn{font-size:160px;font-weight:900;line-height:1.1;animation:rise 1s both}
+#winner .ws{font-size:44px;line-height:1.35;color:var(--gold);margin:6px auto 0;max-width:1500px}
+#rank{position:absolute;left:210px;right:210px;top:480px;display:grid;grid-template-columns:1fr 1fr;gap:8px 40px;font-size:32px}
+#rank .r{display:flex;justify-content:space-between;padding:6px 22px;border-radius:14px;background:rgba(255,255,255,.07)}
+#rank .r b{color:var(--gold);font-variant-numeric:tabular-nums}
+#boardBtns{position:absolute;left:0;right:0;bottom:36px;display:flex;gap:24px;justify-content:center}
+</style>
+<h2>והמנצח הוא</h2>
+<div id="winner"></div>
+<div id="rank"></div>
+<div id="boardBtns"></div>
+</section>
+
+<canvas id="confetti" width="1920" height="1080" style="position:absolute;inset:0;pointer-events:none;z-index:50"></canvas>
+</div>
+
+<style id="ancient">
+:root{--ink:#140c07;--ink2:#24160c;--gold:#d4a24a;--cream:#f4e6c6;--ice:#b9894a;--ok:#6f9a58;--bad:#b4533a;--font:'Frank Ruhl Libre','PingHeb','Ping','Heebo',serif}
+html,body{background:#0b0603}
+#app{background:var(--ink)}
+#bg{background:radial-gradient(ellipse at 50% 28%,rgba(212,162,74,.17),transparent 60%),radial-gradient(ellipse at 50% 125%,rgba(212,162,74,calc(.05 + var(--warm)*.22)),transparent 62%),linear-gradient(180deg,#1d120a,#120a05 70%,#1d120a)}
+#bg i{opacity:.22}#bg i:nth-child(1){background:#8a5420}#bg i:nth-child(2){background:#5c2e12}
+#bg::after{content:'';position:absolute;inset:0;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' seed='9'/><feColorMatrix values='0 0 0 0 .55  0 0 0 0 .38  0 0 0 0 .18  0 0 0 .5 -.12'/></filter><rect width='260' height='260' filter='url(%23n)'/></svg>");opacity:.22;mix-blend-mode:overlay;pointer-events:none}
+#app::after{content:'';position:absolute;inset:14px;border:3px double rgba(212,162,74,.6);pointer-events:none;z-index:30}
+.btn{border-radius:8px;border:2px solid #f0d18a;background:linear-gradient(#e6bd62,#a9772a);color:#2a1805;box-shadow:0 4px 0 #4f330d,0 10px 24px rgba(0,0,0,.4);font-weight:700}
+.btn.ghost{background:rgba(20,12,7,.55);color:var(--gold);border-color:rgba(212,162,74,.7);box-shadow:none}
+#setup textarea{background:rgba(244,230,198,.08);border:2px solid rgba(212,162,74,.5);border-radius:8px}
+#setup p{color:#d9c8a0}#setup .hint{color:#a8946a}
+#thTrack{border-radius:5px;background:rgba(244,230,198,.1);border:1px solid rgba(212,162,74,.45)}#thFill{border-radius:4px}
+.tick{color:#b79d6c}
+#pauseBtn,#muteBtn{border:2px solid rgba(212,162,74,.5);background:rgba(244,230,198,.06);border-radius:8px}
+#muteBtn{border-radius:50%}
+#skipQBtn{border-radius:8px;border:2px solid rgba(212,162,74,.6);background:rgba(212,162,74,.08)}
+#jarC{display:flex;align-items:center;gap:8px;font-size:30px;color:var(--gold);font-weight:700;white-space:nowrap}
+#jarC img{height:62px;width:auto;filter:drop-shadow(0 3px 4px rgba(0,0,0,.6))}#jarC b{font-size:40px;font-variant-numeric:tabular-nums}#jarC span{font-size:24px;color:#c9b68a;font-weight:500}
+#gChest .cc{color:#c9b68a}
+.chip{border-radius:8px;border:2px solid rgba(212,162,74,.35);background:rgba(244,230,198,.07);backdrop-filter:none;-webkit-backdrop-filter:none}
+.chip:hover{border-color:var(--gold)}
+.chip.locked{background:linear-gradient(#e6bd62,#b78530);color:#2a1805;border-color:#f0d18a}
+#players h3{color:#b79d6c}
+.opt{backdrop-filter:none;-webkit-backdrop-filter:none;background:linear-gradient(160deg,#f2e4be,#dfc895);color:#2f1d0b;border:2px solid #8b6420;border-radius:8px;box-shadow:inset 0 0 0 5px rgba(139,100,32,.16),0 8px 16px rgba(0,0,0,.45);font-weight:500}
+.opt:hover{border-color:#e6bd62;transform:translateY(-2px)}
+.opt .lt{background:#6e4219;color:#f4e6c6;font-weight:700}
+.opt.sel{background:linear-gradient(160deg,#f3d98a,#e0b957);border-color:#6e4219}
+.opt.good{background:linear-gradient(160deg,#c3dca3,#98bb73);color:#14290a;border-color:#3f6b2a}
+.opt.bad{background:linear-gradient(160deg,#e5a08a,#c4694e);color:#3a0f05;border-color:#7a2a15}
+.opt.dim{opacity:.35}
+#qText{color:var(--cream);font-weight:700;text-shadow:0 2px 0 rgba(0,0,0,.4)}
+#tbarW{background:rgba(244,230,198,.12)}#tbar{background:#b9894a}
+#toast{border-radius:8px;background:#6f9a58;color:#0f1f08}#toast.bad{background:#b4533a;color:#fff}#toast.info{background:#d4a24a;color:#2a1805}
+#hostHint{color:#7d6a45}
+.cap{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(20,12,7,.92);border:2px solid rgba(212,162,74,.6);border-radius:10px}
+#pauseOv{background:rgba(20,12,7,.88);backdrop-filter:none;-webkit-backdrop-filter:none}
+#rank .r{background:rgba(244,230,198,.08);border-radius:8px}
+#board h2,#winner .ws{color:var(--gold)}
+/* ---- מנעולים נפתחים בהדרגה ---- */
+.pchest .lock{transform:translateY(calc(var(--p,0)*26px)) rotate(calc(var(--p,0)*9deg));transition:transform 1.3s cubic-bezier(.3,.8,.3,1),opacity .7s .15s}
+.pchest .lock.open{transform:translateY(70px) rotate(18deg)}
+#gChest .pchest,#nestWrap .pchest{filter:sepia(.8) saturate(1.25) drop-shadow(0 16px 20px rgba(0,0,0,.5))}
+/* ---- חיפוש הפכים ---- */
+#search{position:absolute;inset:0;z-index:10;display:none;background:#0b0603}
+#search.on{display:block;animation:srIn .7s both}
+@keyframes srIn{from{opacity:0}to{opacity:1}}
+#srImg{position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover;filter:brightness(.95) sepia(.1)}
+#search::after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,transparent 58%,rgba(10,5,2,.62));pointer-events:none}
+#srSpots{position:absolute;inset:0;z-index:3;direction:ltr}
+.spot{position:absolute;width:176px;height:176px;margin:-88px 0 0 -88px;border-radius:50%}
+.spot.cand{cursor:pointer;border:2px solid rgba(244,208,120,.5);background:radial-gradient(circle,rgba(244,208,120,.2),transparent 68%);animation:spotP 2.6s ease-in-out infinite}
+.spot.cand:hover{background:rgba(244,208,120,.34);border-color:#ffe08a}
+@keyframes spotP{50%{transform:scale(1.07);border-color:rgba(244,208,120,.85)}}
+.spot.miss{border-color:#c4694e;animation:spotM .5s}
+@keyframes spotM{20%{transform:translateX(-12px)}40%{transform:translateX(12px)}60%{transform:translateX(-8px)}80%{transform:translateX(8px)}}
+.spot img{position:absolute;left:50%;bottom:36%;height:200px;width:auto;transform:translateX(-50%);filter:drop-shadow(0 10px 10px rgba(0,0,0,.65))}
+.spot.found img{animation:jarIn .8s cubic-bezier(.2,1.5,.4,1) both}
+@keyframes jarIn{from{opacity:0;transform:translateX(-50%) translateY(-40px) scale(.5)}to{opacity:1;transform:translateX(-50%)}}
+#srTop{position:absolute;top:34px;left:50px;right:50px;display:flex;justify-content:space-between;z-index:4;direction:rtl;pointer-events:none}
+#srTop span{background:rgba(20,12,7,.86);border:2px solid rgba(212,162,74,.65);padding:10px 32px;border-radius:8px;font-size:36px;font-weight:700;color:var(--gold)}
+#srCap{position:absolute;bottom:46px;left:50%;transform:translateX(-50%);z-index:4;background:rgba(20,12,7,.88);border:2px solid rgba(212,162,74,.6);border-radius:10px;padding:16px 44px;font-size:42px;font-weight:500;color:var(--cream);white-space:nowrap}
+#srBtns{position:absolute;bottom:50px;left:60px;z-index:4;display:flex;gap:16px}
+/* ---- סיום ---- */
+#jarsWall{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;z-index:2}
+#jarsWall.on{display:flex}
+#jarsWall .jt{font-size:84px;font-weight:900;color:var(--gold);margin-bottom:36px;animation:rise 1s both}
+#jarsWall .jg{display:grid;grid-template-columns:repeat(10,150px);gap:6px 20px;justify-items:center}
+#jarsWall .jg img{height:190px;width:auto;opacity:0;animation:jarIn2 .6s cubic-bezier(.2,1.4,.4,1) both;filter:drop-shadow(0 8px 8px rgba(0,0,0,.6))}
+@keyframes jarIn2{from{opacity:0;transform:translateY(-30px) scale(.6)}to{opacity:1;transform:none}}
+#note{border-radius:6px}
+</style>
+<script>
+(function(){
+'use strict';
+var $=function(s){return document.querySelector(s)};
+var TIME=30;
+
+/* ---------------- שאלות ---------------- */
+var Q=[
+{q:`באיזו שנה אבא ואמא עברו לבית הנוכחי?`,o:[`2000`,`2001`,`1998`],a:[1]},
+{q:`כמה שנים עברו מאז שמיכל נולדה?`,o:[`28`,`31`,`27`],a:[0]},
+{q:`מה אבא יזמין במסעדה?`,o:[`הומפרייז`,`סלט טוסט`,`שקשוקה`],a:[2]},
+{q:`מה אמא תזמין במסעדה?`,o:[`הומפרייז`,`פוקאצ'ה`,`סלט טוסט`],a:[2]},
+{q:`באיזה יום אמא נוסעת לסבתא פאני?`,o:[`שלישי`,`רביעי`,`שישי`],a:[1]},
+{q:`איזו מטרנה הדס של שלמה ואילה אוכלת?`,o:[`אקסטרה קאר`,`AR`,`נוטרילון`],a:[1]},
+{q:`איזו אלרגיה יש לילדים של מיכל?`,o:[`אסטמה`,`אסטמה של העור`,`אלרגיה לאבק`],a:[1]},
+{q:`מי עבר אפנדיציט במשפחה?`,o:[`אמא, רבקה, יהודה`,`אמא, רבקה, הילה`,`אמא ורבקה`],a:[1]},
+{q:`מי מהחתנים רגיש לחלבי?`,o:[`יאיר`,`אביתר`,`אליסף`],a:[2]},
+{q:`מי במשפחה בגיל של מספר שנות הנישואים?`,o:[`אביתר`,`יאיר`],a:[1]},
+{q:`כמה טסטים יהודה עשה?`,o:[`1`,`3`,`2`],a:[0]},
+{q:`כמה אחיות יש לאבא?`,o:[`5`,`7`,`6`],a:[0]},
+{q:`באיזה גיל אמא עברה לערד?`,o:[`9`,`13`,`19`],a:[0]},
+{q:`מתי אליהו התחיל לעשות קרחת לראשונה?`,o:[`בתחילת שנה שעברה`,`בפורים`,`בל"ג בעומר, כשהיה אפשר להסתפר`],a:[1]},
+{q:`איזה משפט אבא הכי אוהב להגיד?`,o:[`תחשוב טוב יהיה טוב`,`אתה תמיד 100%`,`אתה תמיד מספר 1`],a:[2]},
+{q:`מה יש לאמא תמיד ביד?`,o:[`סידור`,`טלפון`,`משקפיים`,`סידור ומשקפיים`],a:[3],wrong:`תלוי מתי… אבל התשובה המדויקת: סידור ומשקפיים.`},
+{q:`באיזה יום אבא עושה קניות לשבת?`,o:[`שלישי`,`רביעי`,`חמישי`],a:[1]},
+{q:`באיזה יום אבא נוסע לרבי דוד?`,o:[`שני`,`רביעי`,`שלישי`,`שני ורביעי`],a:[3]},
+{q:`מי החברה הטובה של אמא?`,o:[`תמר`,`טלי מלכה`,`איילי מילר`],a:[0]},
+{q:`באיזה בית כנסת אבא הכי אוהב להתפלל?`,o:[`היכל זרח`,`הר"ן`,`נחלת בנימין`],a:[2]},
+{q:`מה השם השני של אביתר?`,o:[`יעיש`,`שלום`,`שמעון`],a:[2]},
+{q:`על שם מי נקרא חגי צבי?`,o:[`על שם אבא של אביתר`,`על שם חגי הנביא`,`על שם שני הסבים, וחגי על שם הנביא`],a:[2]},
+{q:`מה אמא הכי אוהבת להכין לשבת?`,o:[`פרגיות ועופות`,`פרגיות ומפרום`,`מפרום ועופות`],a:[0]},
+{q:`מה אבא הכי אוהב לעשות?`,o:[`לכתוב ספרים`,`לנסוע לרבי דוד`,`לנסוע לחומוס אליהו`,`להגיד דרשה בשבת`],a:[0,1]},
+{q:`מה אמא הביאה לסבתא ליום הולדת?`,o:[`פרחים`,`מסעדה`,`טבעת זהב`],a:[0]},
+{q:`באיזה סופר יהודה עובד?`,o:[`מזל וברכה`,`כרפור`,`יש חסד`],a:[0]},
+{q:`כמה זמן נשאר להילה בתוכנית הדרימליינרס?`,o:[`חודש`,`שלושה חודשים`,`4 חודשים`,`חודשיים וחצי`],a:[3]},
+{q:`מה חנה יותר אוהבת: לעבוד בצהרון או לדבר עם נעמי?`,o:[`לעבוד בצהרון`,`לדבר עם נעמי`],a:[1]},
+{q:`באיזה רחוב מיכל ויאיר גרים?`,o:[`רש"י`,`רבי מאיר`,`יוסף קארו`],a:[0]},
+{q:`מה הגימטריה של 30?`,o:[`ל'`,`כ'`,`מ'`,`כ"ח`],a:[0],wrongByOpt:{3:`כ"ח זה 28. זו הברכה שלנו, אבל לא התשובה.`},after:`ל' היא 30. ואנחנו מאחלים לכם כח (כ"ח): הרבה כח, שמחה ונחת.`}
+];
+var OK_LINES=[`בול!`,`נכון!`,`יפה מאוד!`,`מעולה!`,`בדיוק!`];
+var BAD_LINES=[`כמעט! אבל כמעט לא פותח תיבות.`,`אוי. התיבה צחקה בשקט.`,`הילדים כבר מסתכלים עליכם בעין אחת.`,`לא בדיוק. נסו שוב!`,`קרוב, אבל לא.`,`הילדים רשמו לעצמם.`];
+var LT=['א','ב','ג','ד'];
+
+/* ---------------- מצב ---------------- */
+var S={screen:'setup',mode:'comp',names:[],scores:[],i:0,done:0,phase:'idle',locked:-1,banned:{},sel:[],t:TIME,hidden:{},nextTimer:0,paused:false};
+
+/* ---------------- התאמה למסך ---------------- */
+function fit(){
+  var s=Math.min(innerWidth/1920,innerHeight/1080);
+  var x=(innerWidth-1920*s)/2,y=(innerHeight-1080*s)/2;
+  $('#app').style.transform='translate('+x+'px,'+y+'px) scale('+s+')';
+}
+addEventListener('resize',fit);fit();
+
+function show(id){
+  document.querySelectorAll('.screen').forEach(function(e){e.classList.remove('on')});
+  $('#'+id).classList.add('on');S.screen=id;
+}
+function esc(t){var d=document.createElement('div');d.textContent=t;return d.innerHTML}
+function lerp(a,b,t){return Math.round(a+(b-a)*t)}
+function mix(t){var a=[120,88,52],m=[196,138,62],b=[242,192,92],f,g,u;if(t<.5){f=a;g=m;u=t*2}else{f=m;g=b;u=(t-.5)*2}return 'rgb('+lerp(f[0],g[0],u)+','+lerp(f[1],g[1],u)+','+lerp(f[2],g[2],u)+')'}
+
+/* ---------------- תיבה ---------------- */
+function chestInner(locks){
+  var xs=[110,162,214,266,318,370],lk='';
+  var rivets=function(x){return [200,262,324].map(function(y){return '<circle cx="'+x+'" cy="'+y+'" r="4" fill="url(#rivet)" stroke="#2c313b" stroke-width="1"/>'}).join('')};
+  if(locks){
+    lk='<rect x="76" y="214" width="328" height="16" rx="4" fill="url(#steelV)" stroke="#2c313b" stroke-width="2"/>'+
+       '<circle cx="87" cy="222" r="4" fill="url(#rivet)"/><circle cx="393" cy="222" r="4" fill="url(#rivet)"/>'+
+       xs.map(function(x,i){return '<g class="lock" data-i="'+i+'" transform="translate('+x+' 222)">'+
+        '<ellipse cx="0" cy="58" rx="25" ry="5" fill="rgba(0,0,0,.38)"/>'+
+        '<path class="shackle" d="M-11 22 V-12 a11 11 0 0 1 22 0 V22" fill="none" stroke="url(#steelH)" stroke-width="7" stroke-linecap="round"/>'+
+        '<g class="body" filter="url(#dsh)"><rect x="-22" y="14" width="44" height="42" rx="8" fill="url(#brass)" stroke="#5b3a07" stroke-width="2"/>'+
+        '<path d="M-17 25 Q-17 19 -11 19 H11" stroke="#fff3c4" stroke-opacity=".75" stroke-width="2.5" fill="none" stroke-linecap="round"/>'+
+        '<circle cx="0" cy="32" r="5" fill="#2a1a05"/><path d="M-2.2 34 H2.2 L3.4 46 H-3.4Z" fill="#2a1a05"/></g></g>'}).join('');
+  }
+  return '<ellipse cx="240" cy="380" rx="205" ry="15" fill="rgba(0,0,0,.55)" filter="url(#blur8)"/>'+
+  '<g class="glow"><ellipse cx="240" cy="150" rx="180" ry="80" fill="url(#glowR)" opacity="0"/></g>'+
+  '<rect x="60" y="176" width="360" height="190" rx="12" fill="url(#woodBody)" stroke="#2b170a" stroke-width="3"/>'+
+  '<rect x="60" y="176" width="360" height="190" rx="12" filter="url(#wood)" opacity=".6" style="mix-blend-mode:multiply"/>'+
+  '<path d="M150 178V348M240 178V348M330 178V348" stroke="#2b170a" stroke-opacity=".55" stroke-width="3"/>'+
+  '<path d="M153 178V348M243 178V348M333 178V348" stroke="#e0aa6c" stroke-opacity=".22" stroke-width="2"/>'+
+  '<ellipse cx="240" cy="181" rx="176" ry="17" fill="#160a04"/>'+
+  '<rect x="62" y="176" width="22" height="190" fill="url(#steelH)" stroke="#2c313b" stroke-width="2"/>'+
+  '<rect x="396" y="176" width="22" height="190" fill="url(#steelH)" stroke="#2c313b" stroke-width="2"/>'+
+  rivets(73)+rivets(407)+
+  '<rect x="56" y="348" width="368" height="20" rx="4" fill="url(#steelV)" stroke="#2c313b" stroke-width="2"/>'+
+  '<g class="lid"><path d="M56 186 Q56 50 240 50 Q424 50 424 186 Z" fill="url(#woodLid)" stroke="#2b170a" stroke-width="3"/>'+
+  '<path d="M56 186 Q56 50 240 50 Q424 50 424 186 Z" clip-path="url(#lidClip)" filter="url(#wood)" opacity=".55" style="mix-blend-mode:multiply"/>'+
+  '<g clip-path="url(#lidClip)"><rect x="62" y="40" width="22" height="150" fill="url(#steelH)" stroke="#2c313b" stroke-width="2"/><rect x="396" y="40" width="22" height="150" fill="url(#steelH)" stroke="#2c313b" stroke-width="2"/>'+
+  '<circle cx="73" cy="110" r="4" fill="url(#rivet)"/><circle cx="73" cy="150" r="4" fill="url(#rivet)"/><circle cx="407" cy="110" r="4" fill="url(#rivet)"/><circle cx="407" cy="150" r="4" fill="url(#rivet)"/></g>'+
+  '<path d="M96 140 Q110 76 240 62" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="6" stroke-linecap="round"/>'+
+  '<rect x="52" y="176" width="376" height="16" rx="4" fill="url(#steelV)" stroke="#2c313b" stroke-width="2"/></g>'+lk;
+}
+function chestSVG(locks){
+  var xs=[200,330,458,587,718,850],h='<div class="chest pchest" role="img" aria-label="תיבה"><div class="glowp"></div><img class="base" src="chest_open.jpg" alt="">';
+  if(locks)h+=xs.map(function(x,i){return '<div class="lock" data-i="'+i+'" style="left:'+((x-62)/1024*100).toFixed(2)+'%;top:'+(318/768*100).toFixed(2)+'%;width:'+(124/1024*100).toFixed(2)+'%;height:'+(236/768*100).toFixed(2)+'%;background-position:'+(((x-62)/(1024-124))*100).toFixed(2)+'% '+(((318)/(768-236))*100).toFixed(2)+'%"></div>'}).join('');
+  return h+'</div>';
+}
+
+/* ---------------- אודיו ---------------- */
+var A=(function(){
+  var ctx,master,music,filt,timer,nextBeat=0,bc=0,tension=.1,muted=false,ready=false;
+  var SCALE=[110,130.81,146.83,164.81,196,220];
+  function init(){
+    if(ready){if(ctx.state==='suspended')ctx.resume();return}
+    try{
+      ctx=new (window.AudioContext||window.webkitAudioContext)();
+      master=ctx.createGain();master.gain.value=.7;master.connect(ctx.destination);
+      music=ctx.createGain();music.gain.value=.9;music.connect(master);
+      filt=ctx.createBiquadFilter();filt.type='lowpass';filt.frequency.value=220;filt.connect(music);
+      [[55,'sawtooth',.05],[55.4,'sawtooth',.05],[82.4,'triangle',.04]].forEach(function(d){
+        var o=ctx.createOscillator();o.type=d[1];o.frequency.value=d[0];var g=ctx.createGain();g.gain.value=d[2];o.connect(g);g.connect(filt);o.start();
+      });
+      ready=true;
+    }catch(e){ready=false}
+  }
+  function env(g,t,a,d,v){g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(v,t+a);g.gain.exponentialRampToValueAtTime(.0001,t+a+d)}
+  function tone(f,t,d,type,v,dest,f2){
+    if(!ready)return;var o=ctx.createOscillator(),g=ctx.createGain();o.type=type||'sine';o.frequency.setValueAtTime(f,t);
+    if(f2)o.frequency.exponentialRampToValueAtTime(f2,t+d);
+    env(g,t,.01,d,v||.2);o.connect(g);g.connect(dest||master);o.start(t);o.stop(t+d+.05);
+  }
+  function noise(t,d,v,hp){
+    if(!ready)return;var n=ctx.createBuffer(1,Math.floor(ctx.sampleRate*d),ctx.sampleRate),b=n.getChannelData(0);
+    for(var i=0;i<b.length;i++)b[i]=Math.random()*2-1;
+    var s=ctx.createBufferSource();s.buffer=n;var f=ctx.createBiquadFilter();f.type='highpass';f.frequency.value=hp||1500;var g=ctx.createGain();env(g,t,.02,d,v);
+    s.connect(f);f.connect(g);g.connect(master);s.start(t);
+  }
+  function beat(t){
+    if(bc%2===0)tone(130,t,.22,'sine',.5,music,42);else tone(1900,t,.03,'square',.03+tension*.05,music);
+    if(bc%8===4)tone(SCALE[Math.floor(Math.random()*SCALE.length)],t,.9,'triangle',.07,music);
+    if(tension>.6&&bc%2===1)tone(1200,t+.02,.02,'square',.06,music);
+    filt.frequency.setTargetAtTime(180+tension*900,t,.3);
+  }
+  function sched(){
+    while(nextBeat<ctx.currentTime+.15){beat(nextBeat);nextBeat+=60/(88+tension*72)/2;bc++}
+  }
+  return{
+    init:init,
+    start:function(){if(!ready||timer)return;nextBeat=ctx.currentTime+.1;timer=setInterval(sched,40)},
+    tension:function(v){tension=Math.max(0,Math.min(1,v))},
+    toggle:function(){muted=!muted;if(ready)master.gain.value=muted?0:.7;return muted},
+    isMuted:function(){return muted},
+    duck:function(ms){if(!ready)return;music.gain.setTargetAtTime(.2,ctx.currentTime,.05);setTimeout(function(){music.gain.setTargetAtTime(.9,ctx.currentTime,.4)},ms||1600)},
+    chip:function(){if(ready)tone(880,ctx.currentTime,.1,'square',.1)},
+    ok:function(){if(!ready)return;var t=ctx.currentTime;[523,659,784,1047].forEach(function(f,i){tone(f,t+i*.09,.35,'triangle',.25)})},
+    bad:function(){if(!ready)return;var t=ctx.currentTime;tone(170,t,.45,'sawtooth',.2,null,70);tone(120,t+.12,.4,'sawtooth',.15,null,60)},
+    unlock:function(){if(!ready)return;var t=ctx.currentTime;noise(t,.18,.25,800);tone(180,t,.25,'square',.2,null,90);[392,523,659,784].forEach(function(f,i){tone(f,t+.25+i*.1,.4,'triangle',.22)})},
+    step:function(){if(!ready)return;var t=ctx.currentTime+.35;tone(330,t,.18,'triangle',.12);tone(440,t+.08,.25,'triangle',.1)},
+    bigUnlock:function(){if(!ready)return;var t=ctx.currentTime+.3;
+      noise(t,.12,.3,1200);tone(260,t,.12,'square',.25,null,120);
+      noise(t+.35,.25,.35,600);tone(140,t+.35,.3,'square',.3,null,60);
+      [523,659,784,1047,1319].forEach(function(f,i){tone(f,t+.75+i*.11,.6,'triangle',.24)});
+      [523,784,1047].forEach(function(f){tone(f,t+1.4,1.6,'sine',.14)})},
+    fanfare:function(){if(!ready)return;var t=ctx.currentTime;[262,330,392,523,659,784,1047].forEach(function(f,i){tone(f,t+i*.13,1.2,'triangle',.22)});[523,659,784,1047].forEach(function(f){tone(f,t+1.1,2.4,'sine',.15)})},
+    clap:function(secs){if(!ready)return;var t=ctx.currentTime;for(var i=0;i<secs*14;i++)noise(t+Math.random()*secs,.08,.12,2000)},
+    note:function(){if(ready)tone(660,ctx.currentTime,.5,'triangle',.18)},
+    pause:function(){if(ready)ctx.suspend()},
+    resume:function(){if(ready)ctx.resume()}
+  };
+})();
+
+/* ---------------- קונפטי ---------------- */
+var conf={parts:[],run:false};
+function confetti(ms){
+  var c=$('#confetti'),g=c.getContext('2d'),cols=['#f0b94d','#fff4de','#7fb4e8','#4fc27f','#e8604f'];
+  conf.parts=[];for(var i=0;i<220;i++)conf.parts.push({x:Math.random()*1920,y:-Math.random()*900,vx:(Math.random()-.5)*5,vy:3+Math.random()*7,s:10+Math.random()*16,r:Math.random()*6,vr:(Math.random()-.5)*.3,c:cols[i%cols.length]});
+  var end=performance.now()+ms;conf.run=true;
+  (function f(){
+    g.clearRect(0,0,1920,1080);
+    conf.parts.forEach(function(p){p.x+=p.vx;p.y+=p.vy;p.r+=p.vr;g.save();g.translate(p.x,p.y);g.rotate(p.r);g.fillStyle=p.c;g.fillRect(-p.s/2,-p.s/4,p.s,p.s/2);g.restore();if(p.y>1100&&performance.now()<end-1500){p.y=-20;p.x=Math.random()*1920}});
+    if(performance.now()<end&&conf.run)requestAnimationFrame(f);else{g.clearRect(0,0,1920,1080);conf.run=false}
+  })();
+}
+
+/* ---------------- שליטה בזמן (דילוג) ---------------- */
+var skipRes=null,cancelled=false;
+function wait(ms){return new Promise(function(res){var t=setTimeout(done,ms);skipRes=done;function done(){clearTimeout(t);skipRes=null;res()}})}
+function step(ms){return wait(ms).then(function(){if(cancelled)throw new Error('cancel')})}
+document.addEventListener('click',function(e){
+  if(skipRes&&(S.screen==='intro'||S.screen==='finale')&&!e.target.closest('button'))skipRes();
+});
+
+function cap(pre,who,txt){
+  var box=$('#'+pre+'cap');box.classList.remove('on');void box.offsetWidth;
+  $('#'+pre+'capWho').textContent=who;$('#'+pre+'capTxt').textContent=txt;box.classList.add('on');
+  A.note();
+}
+
+/* ---------------- הגדרות והתחלה ---------------- */
+var DEFAULT_NAMES=['מיכל','יאיר','הילה','אביתר','שלמה','אילה','רבקה','אליסף','חנה','יהודה','אליהו','יהודית'];
+$('#namesIn').value=DEFAULT_NAMES.join('\n');
+try{var saved=localStorage.getItem('g30_names_v2');if(saved)$('#namesIn').value=saved}catch(e){}
+function parseNames(){
+  return $('#namesIn').value.split('\n').map(function(s){return s.trim()}).filter(Boolean).slice(0,16);
+}
+function begin(mode){
+  S.mode=mode;
+  var names=parseNames();
+  if(mode==='comp'){
+    if(!names.length){for(var k=1;k<=14;k++)names.push('אורח '+k)}
+    try{localStorage.setItem('g30_names_v2',$('#namesIn').value)}catch(e){}
+  }else names=[];
+  S.names=names;S.scores=names.map(function(){return 0});
+  A.init();A.start();A.tension(.15);
+  buildIntro();playIntro();
+}
+$('#btnComp').addEventListener('click',function(){begin('comp')});
+
+/* ---------------- פתיחה ---------------- */
+function buildIntro(){
+  var dad='<g transform="translate(1500 560)"><g class="char" id="introDad">'+
+    '<rect x="-90" y="40" width="180" height="300" rx="44" fill="#15151d"/><path d="M-32 40 L0 130 L32 40Z" fill="#f4f0e6"/>'+
+    '<rect x="-112" y="70" width="38" height="210" rx="19" fill="#15151d"/><rect x="74" y="70" width="38" height="210" rx="19" fill="#15151d"/>'+
+    '<circle cx="0" cy="-12" r="62" fill="#f0c49b"/><path d="M-54 0 Q-50 95 0 100 Q50 95 54 0 Q36 48 0 52 Q-36 48 -54 0Z" fill="#3a3a44"/>'+
+    '<ellipse cx="0" cy="-66" rx="100" ry="15" fill="#0c0c10"/><rect x="-60" y="-122" width="120" height="58" rx="16" fill="#0c0c10"/>'+
+    '<circle cx="-22" cy="-16" r="6" fill="#2a1d12"/><circle cx="22" cy="-16" r="6" fill="#2a1d12"/><path d="M-16 24 Q0 34 16 24" stroke="#f0c49b" stroke-width="5" fill="none"/></g></g>';
+  var mom='<g transform="translate(420 560)"><g class="char" id="introMom">'+
+    '<path d="M-86 60 Q-86 40 -50 40 H50 Q86 40 86 60 L100 340 H-100Z" fill="#6b2d5c"/>'+
+    '<rect x="-112" y="70" width="38" height="210" rx="19" fill="#6b2d5c"/><rect x="74" y="70" width="38" height="210" rx="19" fill="#6b2d5c"/>'+
+    '<path d="M-72 -10 Q-74 -108 0 -108 Q74 -108 72 -10 Q74 70 44 96 L-44 96 Q-74 70 -72 -10Z" fill="#1f6f78"/>'+
+    '<circle cx="0" cy="-6" r="50" fill="#f0c49b"/>'+
+    '<circle cx="-18" cy="-12" r="5.5" fill="#2a1d12"/><circle cx="18" cy="-12" r="5.5" fill="#2a1d12"/><path d="M-14 20 Q0 30 14 20" stroke="#b4604f" stroke-width="5" fill="none"/></g></g>';
+  var stars='';for(var i=0;i<26;i++){stars+='<circle cx="'+(40+Math.random()*1840).toFixed(0)+'" cy="'+(30+Math.random()*420).toFixed(0)+'" r="'+(1.5+Math.random()*2.5).toFixed(1)+'" fill="#fff4de" opacity="'+(.3+Math.random()*.6).toFixed(2)+'"/>'}
+  $('#introSvgHost').innerHTML='<svg id="introSvg" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">'+
+   '<defs><filter id="sepiaF" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values=".5 .5 .12 0 0  .38 .45 .1 0 0  .26 .3 .08 0 0  0 0 0 1 0"/></filter><radialGradient id="pg2" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd27a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient><linearGradient id="wl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b1b0e"/><stop offset="1" stop-color="#150d06"/></linearGradient></defs>'+
+   '<rect width="1920" height="1080" fill="url(#wl)"/>'+stars+
+   ''+
+   '<rect y="880" width="1920" height="200" fill="#120a04"/>'+
+   '<rect x="680" y="812" width="560" height="34" rx="10" fill="#4a2d17"/><rect x="730" y="844" width="26" height="150" fill="#3a2211"/><rect x="1164" y="844" width="26" height="150" fill="#3a2211"/>'+
+   '<ellipse cx="960" cy="850" rx="330" ry="26" fill="rgba(0,0,0,.55)"/>'+
+   '<ellipse id="introGlow" cx="960" cy="620" rx="420" ry="300" fill="url(#pg2)" opacity="0"/>'+
+   '<g id="introChestG"><image href="chest_locked.jpg" filter="url(#sepiaF)" x="660" y="400" width="600" height="450" style="-webkit-mask-image:linear-gradient(to right,transparent,#000 3.5%,#000 96.5%,transparent),linear-gradient(to bottom,transparent,#000 4%,#000 96%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 3.5%,#000 96.5%,transparent),linear-gradient(to bottom,transparent,#000 4%,#000 96%,transparent);mask-composite:intersect"/></g>'+
+   '<g id="introPhoto" style="display:none"><defs><clipPath id="pcl"><rect x="1386" y="176" width="348" height="522" rx="6"/></clipPath><radialGradient id="pg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f0b94d" stop-opacity=".45"/><stop offset="1" stop-color="#f0b94d" stop-opacity="0"/></radialGradient></defs>'+
+   '<ellipse cx="1560" cy="440" rx="330" ry="400" fill="url(#pg)"/>'+
+   '<ellipse cx="1560" cy="770" rx="190" ry="22" fill="rgba(0,0,0,.5)"/>'+
+   '<image id="introPhotoImg" href="parents_cut.png" x="1364" y="120" width="393" height="650"/>'+
+   '<text x="1560" y="828" text-anchor="middle" fill="#f0b94d" font-size="38" font-weight="700" style="font-family:var(--font)">אבא ואמא</text>'+
+   '<text x="1560" y="868" text-anchor="middle" fill="#c4cee3" font-size="26" style="font-family:var(--font)">שלושים שנה ביחד</text></g>'+
+   '<text id="introBig" x="360" y="520" text-anchor="middle" font-size="340" font-weight="900" fill="none" stroke="#f0b94d" stroke-opacity=".35" stroke-width="3" style="font-family:var(--font)" opacity="0">30</text>'+
+   '</svg>';
+  var pi=new Image();pi.onload=function(){var g=document.getElementById('introPhoto');if(g)g.style.display=''};pi.src='parents_cut.png';
+}
+function countUp(el,to,ms){var t0=performance.now();(function f(){var p=Math.min(1,(performance.now()-t0)/ms);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})()}
+var VOICE=[
+ {f:'voice/t1.mp3',p:['אני התיבה.','שלושים שנה אני שומרת כאן על אוצר.']},
+ {f:'voice/t2.mp3',p:['הילדים שלכם נעלו אותי בשישה מנעולים.','ואני לא נפתחת בקלות.','מי שרוצה לדעת מה בפנים... צריך להרוויח את זה.']},
+ {f:'voice/t3.mp3',p:['הכללים פשוטים. שלושים שאלות.','כל תשובה נכונה מקרבת אתכם אליי,','וכל חמש שאלות... מנעול אחד נפתח.']},
+ {f:'voice/t4.mp3',p:['מי שעונה ראשון, ונכון, מקבל עשר נקודות.','טעיתם? מחכים לשאלה הבאה.']},
+ {f:'voice/t6.mp3',p:['ועוד דבר. שלושים פכי שמן שלי התפזרו בכל חדרי הבית.','אחרי כל שאלה אתן לכם רמז...','ואתם תנחשו, איפה הפך חבוי.']},
+ {f:'voice/t5.mp3',p:['וכשייפתח המנעול השישי... תבינו הכול.','אז מה, מוכנים? שאלה ראשונה.']}
+];
+var vAud=null,vCtx=null,vAn=null,vBuf=null,vRaf=0,vTalk=false;
+function stopVoice(){vTalk=false;if(vAud){try{vAud.pause()}catch(e){}vAud=null}}
+function talkLoop(){
+  var g=document.getElementById('introChestG'),gl=document.getElementById('introGlow');
+  if(!g){vRaf=0;return}
+  var a=0;
+  if(vTalk){
+    if(vAn){vAn.getByteTimeDomainData(vBuf);var m=0;for(var i=0;i<vBuf.length;i++){var d=Math.abs(vBuf[i]-128)/128;if(d>m)m=d}a=Math.min(1,m*2.2)}
+    else a=.5+.5*Math.sin(performance.now()/110);
+  }
+  var sy=1+a*.022,ty=-a*7;
+  g.setAttribute('transform','translate(960 850) scale('+(1+a*.008).toFixed(4)+' '+sy.toFixed(4)+') translate(-960 -850) translate(0 '+ty.toFixed(2)+')');
+  if(gl)gl.setAttribute('opacity',(.08+a*.9).toFixed(3));
+  vRaf=(S.screen==='intro')?requestAnimationFrame(talkLoop):0;
+}
+function speak(v){
+  return new Promise(function(res){
+    var au=new Audio(v.f);vAud=au;var done=false,tmr=[];
+    function fin(){if(done)return;done=true;tmr.forEach(clearTimeout);vTalk=false;skipRes=null;res()}
+    skipRes=function(){try{au.pause()}catch(e){}fin()};
+    /* בפתיחה ישירה מהקובץ (file://) הדפדפן משתיק אודיו שעובר דרך מנתח - מדלגים עליו */
+    if(location.protocol!=='file:')try{
+      if(!vCtx){vCtx=new (window.AudioContext||window.webkitAudioContext)();vAn=vCtx.createAnalyser();vAn.fftSize=512;vBuf=new Uint8Array(vAn.fftSize);vAn.connect(vCtx.destination)}
+      if(vCtx.state==='suspended')vCtx.resume();
+      var src=vCtx.createMediaElementSource(au);src.connect(vAn);
+    }catch(e){vAn=null}
+    au.addEventListener('ended',fin);au.addEventListener('error',function(){setTimeout(fin,v.p.join('').length*70)});
+    au.addEventListener('loadedmetadata',function(){
+      var dur=(au.duration||10)*1000,tot=v.p.join('').length,t=0;
+      v.p.forEach(function(ph,i){
+        tmr.push(setTimeout(function(){if(!done)cap('i','התיבה',ph)},t));
+        t+=dur*ph.length/tot;
+      });
+    });
+    vTalk=true;if(!vRaf)vRaf=requestAnimationFrame(talkLoop);
+    var pr=au.play();if(pr&&pr.catch)pr.catch(function(){setTimeout(fin,v.p.join('').length*70)});
+  });
+}
+function playIntro(){
+  cancelled=false;stopVoice();show('intro');$('#intro').classList.remove('walk');$('#introWrap').classList.remove('zoom');
+  ['icap'].forEach(function(id){$('#'+id).classList.remove('on')});
+  $('#introTitle').style.display='';
+  countUp($('#introNum'),30,2300);
+  if(!vRaf)vRaf=requestAnimationFrame(talkLoop);
+  (async function(){
+    try{
+      await step(2800);
+      $('#introTitle').style.display='none';
+      $('#intro').classList.add('walk');await step(1800);
+      for(var i=0;i<VOICE.length;i++){await speak(VOICE[i]);if(cancelled)throw new Error('cancel');await step(500)}
+      $('#icap').classList.remove('on');
+      $('#introWrap').classList.add('zoom');await step(1500);
+      startGame();
+    }catch(e){ stopVoice(); if(e.message!=='cancel')throw e; }
+  })();
+}
+$('#skipIntro').addEventListener('click',function(){cancelled=true;stopVoice();if(skipRes)skipRes();startGame()});
+
+/* ---------------- משחק ---------------- */
+function buildTicks(){
+  var h='';for(var n=0;n<=30;n+=5){h+='<span class="tick" style="right:'+(n/30*100)+'%">'+n+'</span>'}
+  $('#thTicks').innerHTML=h;
+}
+function startGame(){
+  show('game');
+  $('#game').classList.toggle('parents',S.mode==='parents');
+  $('#gChestSvg').innerHTML=chestSVG(true);
+  buildTicks();
+  S.i=0;S.done=0;S.jars=0;$('#jarN').textContent=0;$('#search').classList.remove('on');
+  $('#hostHint').textContent=S.mode==='comp'?'מקשים: 1–4 תשובה · רווח חשיפת תשובה · N שאלה הבאה · P עצירה · M מוזיקה':'מקשים: 1–4 תשובה · רווח חשיפת תשובה · N שאלה הבאה · P עצירה · M מוזיקה';
+  setProgress(0,true);
+  renderChips();
+  loadQ();
+}
+function setProgress(n,silent){
+  var w=n/30;
+  $('#degN').textContent=n;
+  $('#thFill').style.width=(w*100)+'%';
+  $('#thFill').style.background=mix(w);
+  $('#app').style.setProperty('--warm',w.toFixed(3));
+  document.querySelectorAll('#gChestSvg .lock').forEach(function(l,idx){
+    var p=Math.max(0,Math.min(1,(n-5*idx)/5)),was=l.classList.contains('open'),prev=+(l.style.getPropertyValue('--p')||0);
+    l.style.setProperty('--p',p.toFixed(2));
+    if(p>=1){l.classList.add('open');if(!was&&!silent)l.classList.add('pulse')}
+    else l.classList.remove('open');
+    if(!silent&&p>prev&&p<1){l.classList.remove('pulse');void l.offsetWidth;l.classList.add('pulse');(function(x){setTimeout(function(){x.classList.remove('pulse')},1100)})(l)}
+  });
+  if(!silent&&n>0&&n<30){
+    if(n%5===0){A.bigUnlock();setTimeout(function(){toast('🔓 מנעול '+(n/5)+' מתוך 6 נפתח!','ok',2600)},2700)}
+    else A.step();
+  }
+}
+function renderChips(){
+  var box=$('#chips');
+  box.innerHTML='';
+  S.names.forEach(function(nm,i){
+    var b=document.createElement('button');b.className='chip';b.dataset.p=i;
+    b.innerHTML='<span class="pn"></span><span class="ps"></span>';
+    b.querySelector('.pn').textContent=nm;b.querySelector('.ps').textContent=S.scores[i];
+    box.appendChild(b);
+  });
+}
+function refreshChips(){
+  var top=Math.max.apply(null,S.scores.concat([0]));
+  document.querySelectorAll('.chip').forEach(function(c){
+    var i=+c.dataset.p;c.querySelector('.ps').textContent=S.scores[i];
+    c.classList.toggle('lead',top>0&&S.scores[i]===top);
+    c.classList.toggle('locked',S.locked===i&&S.phase==='locked');
+    c.classList.toggle('banned',!!S.banned[i]);
+  });
+}
+$('#chips').addEventListener('click',function(e){
+  var c=e.target.closest('.chip');if(!c)return;lockPlayer(+c.dataset.p);
+});
+function lockPlayer(i){
+  if(S.paused)return;
+  if(S.phase==='ask'&&!S.banned[i]){S.phase='locked';S.locked=i;S.sel=[];A.chip();toast(S.names[i]+' עונה…','info',1400);paintOpts()}
+  else if(S.phase==='locked'&&S.locked===i){S.phase='ask';S.locked=-1;S.sel=[];paintOpts()}
+  else if(S.phase==='locked'&&!S.banned[i]){S.locked=i;A.chip();toast(S.names[i]+' עונה…','info',1400)}
+  refreshChips();
+}
+function loadQ(){
+  clearTimeout(S.nextTimer);
+  var q=Q[S.i];
+  S.phase='ask';S.locked=-1;S.banned={};S.sel=[];S.t=TIME;S.hidden={};
+  $('#qNum').textContent='שאלה '+(S.i+1)+' מתוך 30';
+  $('#bigNum').textContent=String(S.i+1).padStart(2,'0');
+  $('#qText').textContent=q.q;
+  $('#qHint').textContent=q.a.length>1?'בחרו '+q.a.length+' תשובות':'';
+  var o=$('#opts');o.innerHTML='';o.className=q.o.length<=3?'one':'';
+  q.o.forEach(function(t,k){
+    var b=document.createElement('button');b.className='opt';b.dataset.k=k;
+    b.innerHTML='<span class="lt"></span><span class="ot"></span>';
+    b.querySelector('.lt').textContent=LT[k];b.querySelector('.ot').textContent=t;o.appendChild(b);
+  });
+  refreshChips();updTimer();
+}
+function paintOpts(){
+  document.querySelectorAll('.opt').forEach(function(b){
+    var k=+b.dataset.k;
+    b.classList.toggle('sel',S.sel.indexOf(k)>=0);
+  });
+}
+$('#opts').addEventListener('click',function(e){var b=e.target.closest('.opt');if(b)choose(+b.dataset.k)});
+function choose(k){
+  var q=Q[S.i];
+  if(S.paused||S.phase==='result'||S.hidden[k])return;
+  if(S.mode==='comp'&&S.phase!=='locked'){toast('לחצו קודם על שם מי שענה','info',1600);return}
+  if(q.a.length>1){
+    var at=S.sel.indexOf(k);if(at>=0)S.sel.splice(at,1);else S.sel.push(k);
+    paintOpts();
+    if(S.sel.length===q.a.length)evaluate(S.sel.slice());
+  }else evaluate([k]);
+}
+function sameSet(a,b){return a.length===b.length&&a.every(function(x){return b.indexOf(x)>=0})}
+function evaluate(arr){
+  var q=Q[S.i];
+  if(sameSet(arr,q.a))right();else wrong(arr);
+}
+function mark(cls,idxs){document.querySelectorAll('.opt').forEach(function(b){if(idxs.indexOf(+b.dataset.k)>=0)b.classList.add(cls)})}
+function right(){
+  var q=Q[S.i];S.phase='result';
+  mark('good',q.a);document.querySelectorAll('.opt').forEach(function(b){if(q.a.indexOf(+b.dataset.k)<0)b.classList.add('dim')});
+  var line=OK_LINES[S.i%OK_LINES.length];
+  if(S.mode==='comp'&&S.locked>=0){
+    var pts=10;S.scores[S.locked]+=pts;
+    line=S.names[S.locked]+': '+line+' +'+pts;
+    var chip=document.querySelector('.chip[data-p="'+S.locked+'"]');
+    refreshChips();if(chip){chip.classList.remove('pop');void chip.offsetWidth;chip.classList.add('pop')}
+  }
+  A.ok();A.duck(1800);A.tension(.1);
+  S.done++;setProgress(S.done);
+  toast(q.after||line,'ok',q.after?6500:2600);
+  scheduleNext(q.after?7000:3000);
+}
+function wrong(arr){
+  var q=Q[S.i];A.bad();
+  var msg=q.wrong;
+  if(!msg&&q.wrongByOpt&&arr.length===1&&q.wrongByOpt[arr[0]])msg=q.wrongByOpt[arr[0]];
+  if(!msg)msg=BAD_LINES[(S.i+S.done)%BAD_LINES.length];
+  document.querySelectorAll('.opt').forEach(function(b){
+    if(arr.indexOf(+b.dataset.k)>=0){b.classList.add('bad');(function(bb){setTimeout(function(){bb.classList.remove('bad','sel')},900)})(b)}
+  });
+  if(q.a.length===1){arr.forEach(function(k){S.hidden[k]=true;var b=document.querySelector('.opt[data-k="'+k+'"]');if(b)setTimeout(function(){b.classList.add('dim')},900)})}
+  if(S.mode==='comp'&&S.locked>=0){S.banned[S.locked]=true}
+  S.locked=-1;S.sel=[];S.phase='ask';
+  toast(msg,'bad',3000);
+  refreshChips();
+  if(S.mode==='comp'&&S.names.length&&S.names.every(function(_,i){return S.banned[i]}))setTimeout(reveal,1800);
+}
+function reveal(){
+  if(S.paused||S.phase==='result')return;
+  var q=Q[S.i];S.phase='result';
+  document.querySelectorAll('.opt').forEach(function(b){
+    b.classList.remove('sel');
+    if(q.a.indexOf(+b.dataset.k)>=0)b.classList.add('good');else b.classList.add('dim');
+  });
+  A.duck(1500);A.tension(.1);
+  S.done++;setProgress(S.done);
+  toast(q.after||'התשובה הנכונה מסומנת.','info',q.after?6500:3200);
+  refreshChips();
+  scheduleNext(q.after?7000:4500);
+}
+function scheduleNext(ms){clearTimeout(S.nextTimer);S.nextTimer=setTimeout(afterQ,ms)}
+function afterQ(){if(S.paused||S.screen!=='game'||S.phase!=='result')return;startSearch()}
+function next(){
+  if(S.paused||S.screen!=='game')return;
+  if(S.phase==='search'){endSearch();return}
+  if(S.phase!=='result')return;
+  clearTimeout(S.nextTimer);startSearch();
+}
+function advance(){if(S.i>=Q.length-1){finale();return}S.i++;loadQ()}
+function skipQ(){
+  if(S.paused||S.screen!=='game')return;
+  if(S.phase!=='result'&&S.phase!=='search')reveal();
+  next();
+}
+/* ---------------- חיפוש הפכים ---------------- */
+var ROOMS=[
+ {n:'המרתף',img:'rooms/room1.jpg',s:[[86,33],[14,48],[90,78],[41,52],[73,63]]},
+ {n:'חדר העבודה',img:'rooms/room2.jpg',s:[[21,45],[58,60],[10,24],[71,36],[91,66]]},
+ {n:'המטבח',img:'rooms/room3.jpg',s:[[54,57],[43,25],[8,45],[94,75],[81,40]]},
+ {n:'החצר',img:'rooms/room4.jpg',s:[[21,50],[52,52],[4,82],[70,62],[91,45]]},
+ {n:'חדר השינה',img:'rooms/room5.jpg',s:[[30,55],[6,52],[62,35],[94,62],[78,66]]},
+ {n:'הגג',img:'rooms/room6.jpg',s:[[61,53],[6,76],[14,70],[88,70],[80,35]]}
+];
+var sAud=null;
+function stopSay(){if(sAud){var a=sAud;sAud=null;try{a.pause()}catch(e){}}}
+function sayFile(f,cb){
+  stopSay();var au=new Audio(f),d=false;sAud=au;
+  function fin(){if(d)return;d=true;if(sAud===au)sAud=null;if(cb)cb()}
+  au.addEventListener('ended',fin);au.addEventListener('error',function(){setTimeout(fin,1500)});
+  au.addEventListener('loadedmetadata',function(){A.duck((au.duration||5)*1000+300)});
+  var pr=au.play();if(pr&&pr.catch)pr.catch(function(){setTimeout(fin,1500)});
+}
+function pad2(n){return (n<10?'0':'')+n}
+function jarCount(){$('#jarN').textContent=S.jars}
+function startSearch(){
+  if(S.paused)return;
+  S.phase='search';S.tries=0;S.found=false;S.busy=false;clearTimeout(S.sT);
+  var j=S.i,r=Math.floor(j/5),k=j%5,R=ROOMS[r];
+  var ov=$('#search'),img=$('#srImg');
+  if(img.getAttribute('src')!==R.img)img.src=R.img;
+  if(ROOMS[r+1]){var pi=new Image();pi.src=ROOMS[r+1].img}
+  $('#srTitle').textContent='חדר '+(r+1)+' מתוך 6 · '+R.n;$('#srCount').textContent='פך '+(j+1)+' מתוך 30';
+  var h='';R.s.forEach(function(p,i){h+='<div class="spot '+(i<k?'found':'cand')+'" data-i="'+i+'" style="left:'+p[0]+'%;top:'+p[1]+'%">'+(i<k?'<img src="jar_cut.png" alt="">':'')+'</div>'});
+  $('#srSpots').innerHTML=h;
+  $('#srCap').textContent='התיבה מרמזת… לחצו על המקום שבו הפך מוסתר';
+  ov.classList.remove('on');void ov.offsetWidth;ov.classList.add('on');
+  A.tension(.05);
+  S.sT=setTimeout(function(){if(!S.paused)sayFile('voice/h'+pad2(j+1)+'.mp3')},900);
+}
+function foundJar(el){
+  S.found=true;S.busy=true;
+  el.classList.remove('cand','miss');el.classList.add('found');
+  el.innerHTML='<img src="jar_cut.png" alt="">';
+  S.jars++;jarCount();A.ok();
+  $('#srCap').textContent='נמצא! עוד פך חזר אל התיבה.';
+  sayFile('voice/found'+(S.i%3+1)+'.mp3',function(){S.sT=setTimeout(endSearch,900)});
+}
+function missJar(el){
+  S.tries++;el.classList.remove('miss');void el.offsetWidth;el.classList.add('miss');A.bad();setTimeout(function(){el.classList.remove('miss')},650);
+  if(S.tries>=2){
+    S.busy=true;$('#srCap').textContent='לא שם. הנה המקום.';
+    sayFile('voice/miss'+(S.i%3+1)+'.mp3',function(){
+      var k=S.i%5,t=document.querySelector('#srSpots .spot[data-i="'+k+'"]');if(t)foundJar(t)
+    });
+  }else{
+    $('#srCap').textContent='לא שם. נסו שוב.';
+    sayFile('voice/miss'+(S.i%3+1)+'.mp3');
+  }
+}
+$('#srSpots').addEventListener('click',function(e){
+  if(S.phase!=='search'||S.found||S.busy||S.paused)return;
+  var s=e.target.closest('.spot.cand');if(!s)return;
+  clearTimeout(S.sT);
+  if(+s.dataset.i===S.i%5)foundJar(s);else missJar(s);
+});
+$('#srReplay').addEventListener('click',function(){if(S.phase==='search'&&!S.busy&&!S.found)sayFile('voice/h'+pad2(S.i+1)+'.mp3')});
+$('#srSkip').addEventListener('click',function(){if(S.phase==='search')endSearch()});
+function endSearch(){
+  if(S.phase!=='search')return;
+  if(S.paused){clearTimeout(S.sT);S.sT=setTimeout(endSearch,500);return}
+  clearTimeout(S.sT);stopSay();
+  if(!S.found){S.found=true;S.jars++;jarCount()}
+  S.phase='between';
+  $('#search').classList.remove('on');
+  advance();
+}
+var _sk=document.getElementById('skipQBtn');if(_sk)_sk.addEventListener('click',skipQ);
+function updTimer(){
+  var p=Math.max(0,S.t/TIME);
+  $('#tbar').style.width=(p*100)+'%';
+  $('#tnum').textContent=Math.ceil(S.t);
+  var low=S.t<=8;
+  $('#tbar').classList.toggle('low',low);$('#tnum').classList.toggle('low',low);
+}
+setInterval(function(){
+  if(S.screen!=='game'||S.paused)return;
+  if(S.phase==='ask'){
+    S.t-=.1;
+    if(S.t<=0){S.t=0;reveal()}
+    A.tension(1-S.t/TIME);
+  }else if(S.phase==='locked'){A.tension(.55+(1-S.t/TIME)*.3)}
+  updTimer();
+},100);
+var toastT=0;
+function toast(txt,kind,ms){
+  var t=$('#toast');t.textContent=txt;t.className='on'+(kind==='bad'?' bad':kind==='info'?' info':'');
+  clearTimeout(toastT);toastT=setTimeout(function(){t.className=''},ms||2200);
+}
+function setPause(on){
+  if(S.screen!=='game')return;
+  S.paused=on;
+  $('#pauseOv').classList.toggle('on',on);
+  if(on){
+    clearTimeout(S.nextTimer);A.pause();if(sAud)sAud.pause();
+    if(S.phase==='search'&&!sAud){clearTimeout(S.sT);S.sT=0;S.resumeHint=!S.found&&!S.busy}
+  }else{
+    A.resume();if(sAud)sAud.play();if(S.phase==='result')scheduleNext(900);
+    if(S.phase==='search'&&!sAud){
+      if(S.resumeHint)S.sT=setTimeout(function(){sayFile('voice/h'+pad2(S.i+1)+'.mp3')},500);
+      else if(S.found)S.sT=setTimeout(endSearch,900);
+    }
+    S.resumeHint=false;
+  }
+}
+$('#pauseBtn').addEventListener('click',function(){setPause(true)});
+$('#resumeBtn').addEventListener('click',function(){setPause(false)});
+$('#quitBtn').addEventListener('click',function(){S.paused=false;$('#pauseOv').classList.remove('on');A.resume();restart()});
+$('#muteBtn').addEventListener('click',function(){var m=A.toggle();this.textContent=m?'✕':'♪'});
+document.addEventListener('keydown',function(e){
+  if(e.target&&e.target.tagName==='TEXTAREA')return;
+  var k=e.key.toLowerCase();
+  if(S.screen==='game'){
+    if(S.paused&&k!=='p'&&k!=='escape')return;
+    if(k>='1'&&k<='4'){var n=+k-1;if(n<Q[S.i].o.length)choose(n)}
+    else if(k===' '){e.preventDefault();if(S.phase==='result'||S.phase==='search')next();else reveal()}
+    else if(k==='n')next();
+    else if(k==='m')$('#muteBtn').click();
+    else if(k==='p'||k==='escape')setPause(!S.paused);
+  }else if((S.screen==='intro'||S.screen==='finale')&&(k===' '||k==='enter')){e.preventDefault();if(skipRes)skipRes()}
+});
+
+/* ---------------- סיום ---------------- */
+async function finale(){
+  show('finale');cancelled=false;
+  A.tension(.05);
+  document.querySelectorAll('#gChestSvg .lock').forEach(function(l){l.classList.add('open')});
+  $('#cele').classList.remove('on');$('#note').className='';$('#note').innerHTML='';$('#turn').classList.remove('on');
+  var nest=$('#nestWrap');nest.style.display='';
+  function put(width,locks){nest.className='';nest.style.width=width+'px';nest.innerHTML=chestSVG(locks);void nest.offsetWidth;nest.className='pop'}
+  try{
+    nest.style.display='none';
+    var jg=$('#jarsG'),jh='';for(var q=0;q<30;q++)jh+='<img src="jar_cut.png" alt="" style="animation-delay:'+(q*110)+'ms">';jg.innerHTML=jh;
+    $('#jarsWall').classList.add('on');sayFile('voice/final.mp3');
+    await step(9800);stopSay();$('#jarsWall').classList.remove('on');nest.style.display='';
+    put(760,true);
+    await step(1200);A.unlock();
+    nest.querySelectorAll('.lock').forEach(function(l){l.classList.add('open')});
+    await step(900);
+    nest.querySelector('.chest').classList.add('open');
+    cap('f','','התיבה נפתחת… ובתוכה?');
+    await step(3000);
+    nest.className='out';await step(600);put(520,false);A.note();
+    await step(900);nest.querySelector('.chest').classList.add('open');
+    cap('f','אבא','מי החליט על הכמות הזאת?');await step(2800);
+    nest.className='out';await step(600);put(330,false);A.note();
+    await step(900);nest.querySelector('.chest').classList.add('open');
+    cap('f','אמא','עוד אחת קטנה.');await step(2300);
+    cap('f','אבא','ועוד אחת…');await step(2200);
+    $('#fcap').classList.remove('on');
+    var note=$('#note');note.innerHTML='מזל טוב! הפתק הזה קיבל תפקיד אחרון בסרטון: להגיד לכם להסתובב.<small>מיהודית</small>';
+    note.classList.add('on');A.fanfare();
+    await step(6200);
+    note.classList.remove('on');nest.style.display='none';
+    $('#turn').classList.add('on');await step(2300);
+    $('#turn').classList.remove('on');
+    $('#cele').classList.add('on');
+    A.fanfare();A.clap(4);confetti(9000);
+    var b=$('#celeBtns');b.innerHTML='';
+    if(S.mode==='comp'){var w=document.createElement('button');w.className='btn';w.textContent='ומי המנצח?';w.onclick=showBoard;b.appendChild(w)}
+    var r=document.createElement('button');r.className='btn ghost';r.textContent='משחק מחדש';r.onclick=restart;b.appendChild(r);
+  }catch(e){if(e.message!=='cancel')throw e}
+}
+function showBoard(){
+  conf.run=false;
+  var order=S.names.map(function(n,i){return{n:n,s:S.scores[i]}}).sort(function(a,b){return b.s-a.s});
+  show('board');
+  var top=order[0]||{n:'',s:0};
+  var tied=order.filter(function(o){return o.s===top.s});
+  $('#winner').innerHTML='<div class="wn"></div><div class="ws"></div>';
+  var wn=$('#winner .wn'),big=tied.length===1?160:(tied.length===2?120:72);
+  wn.style.fontSize=big+'px';
+  if(top.s===0){wn.textContent='עוד אין מנצח';wn.style.fontSize='110px';$('#winner .ws').textContent='אף אחד עוד לא צבר נקודות'}
+  else if(tied.length>3){wn.textContent='תיקו!';wn.style.fontSize='130px';$('#winner .ws').textContent=tied.length+' משתתפים עם '+top.s+' נקודות: '+tied.map(function(o){return o.n}).join(', ')}
+  else{wn.textContent=tied.map(function(o){return o.n}).join(' ו');$('#winner .ws').textContent=top.s+' נקודות'+(tied.length>1?' (תיקו!)':'')}
+  var r=$('#rank');r.innerHTML='';
+  order.slice(tied.length).forEach(function(o,i){
+    var d=document.createElement('div');d.className='r';d.innerHTML='<span></span><b></b>';
+    d.querySelector('span').textContent=(i+tied.length+1)+'. '+o.n;d.querySelector('b').textContent=o.s;r.appendChild(d);
+  });
+  var bt=$('#boardBtns');bt.innerHTML='';
+  var rb=document.createElement('button');rb.className='btn ghost';rb.textContent='משחק מחדש';rb.onclick=restart;bt.appendChild(rb);
+  A.fanfare();A.clap(3);confetti(7000);
+}
+function restart(){
+  conf.run=false;clearTimeout(S.nextTimer);clearTimeout(S.sT);stopSay();$('#search').classList.remove('on');
+  $('#app').style.setProperty('--warm',0);
+  A.tension(.1);
+  show('setup');
+}
+})();
+</script>
+</body>
+</html>
