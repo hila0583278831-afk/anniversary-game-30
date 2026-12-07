@@ -133,6 +133,8 @@
   src: url(fonts/Heebo-900-latin.woff2) format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
+@font-face{font-family:'Anton';font-weight:400;font-display:block;src:url(fonts/Anton-400-latin.woff2) format('woff2')}
+@font-face{font-family:'Great Vibes';font-weight:400;font-display:block;src:url(fonts/GreatVibes-400-latin.woff2) format('woff2')}
 </style>
 <style>
 /* חדר ערב כחול עמוק שמתחמם לזהב ככל שהמד עולה. לוח 1920x1080 שמתכווץ למסך */
@@ -181,6 +183,79 @@ button{font-family:inherit;color:inherit;cursor:pointer}
 .btn.small{font-size:26px;padding:12px 28px}
 </style>
 <div id="bg"><i></i><i></i></div>
+
+<!-- פתיחת חנוכה: חושך, שמונה נרות, HAPPY Hanukkah -->
+<div id="hanuka" aria-label="Happy Hanukkah">
+<style>
+#hanuka{position:absolute;inset:0;z-index:50;display:none;direction:ltr;overflow:hidden;cursor:pointer;--lit:0;
+  background:radial-gradient(ellipse at 50% 58%,#1d1209 0%,#0a0603 62%,#040201 100%);transition:opacity .9s}
+#hanuka.on{display:block}
+#hanuka.out{opacity:0;pointer-events:none}
+#hanuka .glow{position:absolute;left:50%;top:52%;width:1500px;height:1100px;margin:-550px 0 0 -750px;border-radius:50%;
+  background:radial-gradient(ellipse,rgba(255,176,64,.55),rgba(212,120,30,.22) 38%,transparent 68%);
+  opacity:calc(var(--lit)*.85);transition:opacity .35s;animation:hkFlick 2.3s ease-in-out infinite alternate;filter:blur(20px)}
+@keyframes hkFlick{0%{transform:scale(1)}30%{transform:scale(1.03) translateX(8px)}60%{transform:scale(.98) translateX(-6px)}100%{transform:scale(1.02)}}
+#hanuka .big{position:absolute;left:0;right:0;top:50%;margin-top:-640px;text-align:center;font:400 1380px/1 'Anton',sans-serif;letter-spacing:-.02em;
+  color:transparent;background:radial-gradient(ellipse at 50% 55%,#f6c766 0%,#a8691f 34%,#3a210c 70%);-webkit-background-clip:text;background-clip:text;
+  opacity:calc(.07 + var(--lit)*.4);transition:opacity .35s,transform 6s ease-out;transform:scale(1.06)}
+#hanuka.on .big{transform:scale(1)}
+#hanuka.hold .big,#hanuka.hold .glow{opacity:.03;transition:opacity .25s}
+#hanuka.slam .big{opacity:.62;transition:opacity .15s}
+#hanuka.slam .glow{opacity:1;transition:opacity .15s}
+#hanuka .flash{position:absolute;inset:0;background:#fff1cf;opacity:0;pointer-events:none}
+#hanuka.slam .flash{animation:hkFlash .7s ease-out}
+@keyframes hkFlash{0%{opacity:.75}100%{opacity:0}}
+/* כותרת */
+#hanuka .ttl{position:absolute;left:0;right:0;top:250px;text-align:center}
+#hanuka .eye{font:500 34px/1 'Heebo',sans-serif;letter-spacing:.32em;color:var(--cream);direction:rtl;opacity:0;transform:translateY(-10px);transition:opacity .8s,transform .8s}
+#hanuka .happy{display:inline-block;margin-top:34px;font:400 340px/.9 'Anton',sans-serif;letter-spacing:.05em;color:#fff4de;
+  text-shadow:0 0 40px rgba(255,190,90,.55),0 0 120px rgba(255,150,40,.35);opacity:0;transform:scale(1.9);filter:blur(14px)}
+#hanuka.slam .happy{opacity:1;transform:none;filter:none;transition:transform .45s cubic-bezier(.2,1.4,.4,1),opacity .2s,filter .3s}
+#hanuka .script{position:absolute;left:50%;top:330px;margin-left:-180px;font:400 250px/1 'Great Vibes',cursive;white-space:nowrap;
+  color:transparent;background:linear-gradient(100deg,#fde9a0,#f0b94d 40%,#c8862a 70%,#fde9a0);-webkit-background-clip:text;background-clip:text;
+  filter:drop-shadow(0 6px 14px rgba(0,0,0,.7)) drop-shadow(0 0 24px rgba(255,180,70,.45));transform:rotate(-8deg);
+  clip-path:inset(-20% 100% -20% 0);padding:0 30px}
+#hanuka.write .script{clip-path:inset(-20% -5% -20% 0);transition:clip-path 1.3s cubic-bezier(.5,0,.3,1)}
+#hanuka .sub{margin-top:150px;font:500 26px/1 'Heebo',sans-serif;letter-spacing:.4em;color:#d9c39a;direction:rtl;opacity:0;transition:opacity .9s .2s}
+#hanuka .pill{display:inline-block;margin-top:34px;padding:14px 38px;border:2px solid rgba(240,185,77,.55);border-radius:999px;font:700 26px/1 'Heebo',sans-serif;color:var(--gold);letter-spacing:.12em;direction:rtl;opacity:0;transition:opacity .9s .5s}
+#hanuka.meta .eye{opacity:.9;transform:none}
+#hanuka.meta .sub,#hanuka.meta .pill{opacity:1}
+/* כוכבים קטנים בפינות */
+#hanuka .spk{position:absolute;color:#f6d38a;font:300 46px/1 sans-serif;opacity:0;transition:opacity 1s}
+#hanuka.meta .spk{opacity:.8;animation:hkTw 1.6s ease-in-out infinite alternate}
+@keyframes hkTw{to{opacity:.2;transform:scale(.7) rotate(45deg)}}
+/* חנוכייה */
+#hanuka .menorah{position:absolute;left:50%;bottom:70px;width:860px;margin-left:-430px;height:200px;display:flex;justify-content:space-between;align-items:flex-end}
+#hanuka .menorah::after{content:'';position:absolute;left:-10px;right:-10px;bottom:-6px;height:8px;border-radius:4px;background:linear-gradient(90deg,transparent,#8a5a22 15%,#d4a24a 50%,#8a5a22 85%,transparent)}
+#hanuka .cn{position:relative;width:22px;height:96px;border-radius:4px 4px 2px 2px;background:linear-gradient(90deg,#c9b28a,#fff4de 45%,#b79c70)}
+#hanuka .cn.sh{height:150px}
+#hanuka .cn::before{content:'';position:absolute;left:50%;bottom:100%;width:26px;height:46px;margin-left:-13px;margin-bottom:4px;
+  border-radius:50% 50% 50% 50%/62% 62% 38% 38%;background:radial-gradient(ellipse at 50% 72%,#fff 0%,#ffe27a 28%,#ff9d2e 62%,rgba(255,90,0,0) 75%);
+  transform-origin:50% 100%;transform:scale(0);opacity:0;transition:transform .25s cubic-bezier(.2,1.8,.4,1),opacity .2s}
+#hanuka .cn::after{content:'';position:absolute;left:50%;bottom:100%;width:170px;height:170px;margin:0 0 -50px -85px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,190,80,.5),transparent 65%);opacity:0;transition:opacity .4s}
+#hanuka .cn.on::before{transform:scale(1);opacity:1;animation:hkFlame .18s ease-in-out infinite alternate}
+#hanuka .cn.on::after{opacity:1}
+@keyframes hkFlame{from{transform:scale(1) skewX(-3deg)}to{transform:scale(.93,1.06) skewX(3deg)}}
+#hanuka .skip{position:absolute;left:40px;bottom:26px;font:400 22px/1 'Heebo',sans-serif;color:rgba(255,244,222,.35);direction:rtl}
+</style>
+<div class="glow"></div>
+<div class="big" aria-hidden="true">30</div>
+<div class="flash"></div>
+<span class="spk" style="left:90px;top:90px">+</span><span class="spk" style="right:90px;top:110px">+</span>
+<span class="spk" style="left:110px;bottom:120px">+</span><span class="spk" style="right:110px;bottom:140px">+</span>
+<div class="ttl">
+  <div class="eye">שלושים שנה · אבא ואמא</div>
+  <div class="happy">HAPPY</div>
+  <div class="script">Hanukkah</div>
+</div>
+<div class="menorah" aria-hidden="true">
+  <i class="cn" data-k="7"></i><i class="cn" data-k="6"></i><i class="cn" data-k="5"></i><i class="cn" data-k="4"></i>
+  <i class="cn sh" data-k="8"></i>
+  <i class="cn" data-k="3"></i><i class="cn" data-k="2"></i><i class="cn" data-k="1"></i><i class="cn" data-k="0"></i>
+</div>
+<div class="skip">לחיצה או מקש כלשהו: דילוג</div>
+</div>
 
 <!-- הגדרות -->
 <section id="setup" class="screen on">
@@ -688,6 +763,11 @@ var A=(function(){
     fanfare:function(){if(!ready)return;var t=ctx.currentTime;[262,330,392,523,659,784,1047].forEach(function(f,i){tone(f,t+i*.13,1.2,'triangle',.22)});[523,659,784,1047].forEach(function(f){tone(f,t+1.1,2.4,'sine',.15)})},
     clap:function(secs){if(!ready)return;var t=ctx.currentTime;for(var i=0;i<secs*14;i++)noise(t+Math.random()*secs,.08,.12,2000)},
     note:function(){if(ready)tone(660,ctx.currentTime,.5,'triangle',.18)},
+    /* פתיחת חנוכה: רחש נמוך, מכת תוף לכל נר, מכה גדולה וצלצול */
+    swell:function(){if(!ready)return;var t=ctx.currentTime;tone(41,t,4.6,'sawtooth',.07,null,55);tone(61.7,t+.4,4.2,'triangle',.06,null,82)},
+    drum:function(i){if(!ready)return;var t=ctx.currentTime;tone(95+i*4,t,.45,'sine',.55+i*.03,null,38);noise(t,.07,.05+i*.012,2500);tone(523.25*Math.pow(2,[0,2,4,5,7,9,11,12,14][i]/12),t+.02,.5,'triangle',.05)},
+    slam:function(){if(!ready)return;var t=ctx.currentTime;tone(70,t,1.1,'sine',.9,null,30);tone(140,t,.5,'square',.18,null,45);noise(t,1.4,.32,300);noise(t,.9,.12,5000)},
+    chime:function(){if(!ready)return;var t=ctx.currentTime;[784,988,1175,1568,1976].forEach(function(f,i){tone(f,t+i*.12,1.4,'sine',.13)});[392,523,659].forEach(function(f){tone(f,t+.2,2.6,'triangle',.08)})},
     pause:function(){if(ready)ctx.suspend()},
     resume:function(){if(ready)ctx.resume()}
   };
@@ -735,8 +815,36 @@ function begin(mode){
     try{localStorage.setItem('g30_names_v2',$('#namesIn').value)}catch(e){}
   }else names=[];
   S.names=names;S.scores=names.map(function(){return 0});
-  A.init();A.start();A.tension(.15);
-  buildIntro();playIntro();
+  A.init();
+  playHanuka(function(){A.start();A.tension(.15);buildIntro();playIntro()});
+}
+
+/* ---------------- פתיחת חנוכה ---------------- */
+function playHanuka(next){
+  var h=$('#hanuka'),timers=[],over=false;
+  function at(ms,f){timers.push(setTimeout(f,ms))}
+  function finish(){
+    if(over)return;over=true;timers.forEach(clearTimeout);
+    removeEventListener('keydown',onKey);h.removeEventListener('click',onClick);
+    h.classList.add('out');setTimeout(function(){h.className='';h.style.setProperty('--lit',0)},900);
+    next();
+  }
+  function onKey(e){if(e.key!=='F11')finish()}
+  function onClick(e){e.stopPropagation();finish()}/* שהלחיצה לא תדלג גם על הפתיחה הבאה */
+  h.querySelectorAll('.cn').forEach(function(c){c.classList.remove('on')});
+  h.className='on';h.style.setProperty('--lit',0);
+  addEventListener('keydown',onKey);h.addEventListener('click',onClick);
+  at(200,function(){A.swell()});
+  var order=[8,0,1,2,3,4,5,6,7];/* השמש קודם, אחריו 8 הנרות */
+  order.forEach(function(k,i){at(700+i*430,function(){
+    h.querySelector('.cn[data-k="'+k+'"]').classList.add('on');
+    h.style.setProperty('--lit',(i/8).toFixed(3));A.drum(i);
+  })});
+  at(5000,function(){h.classList.add('hold')});
+  at(5350,function(){h.classList.add('slam');A.slam()});
+  at(5900,function(){h.classList.add('write');A.chime()});
+  at(6500,function(){h.classList.add('meta')});
+  at(9300,finish);
 }
 $('#btnComp').addEventListener('click',function(){begin('comp')});
 
